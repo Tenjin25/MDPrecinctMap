@@ -29,33 +29,33 @@
   },
   "general": {
     "results": {
-      "6": {
-        "total_votes": 288343,
-        "dem_votes": 134989,
-        "rep_votes": 153037,
-        "other_votes": 317,
+      "1": {
+        "dem_votes": 126313,
+        "rep_votes": 168254,
+        "other_votes": 327,
+        "total_votes": 294894,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Chris Chaffee",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 6.259212118900059
+        "margin_pct": 14.22239855676955
       },
-      "7": {
-        "total_votes": 191011,
-        "dem_votes": 156046,
-        "rep_votes": 34639,
-        "other_votes": 326,
+      "2": {
+        "dem_votes": 160652,
+        "rep_votes": 79624,
+        "other_votes": 302,
+        "total_votes": 240578,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Chris Chaffee",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -63.56021380967588
+        "margin_pct": -33.68055266898885
       },
       "3": {
-        "total_votes": 307755,
         "dem_votes": 193814,
         "rep_votes": 113453,
         "other_votes": 488,
+        "total_votes": 307755,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Chris Chaffee",
         "winner": "Democratic",
@@ -63,10 +63,10 @@
         "margin_pct": -26.112004679046645
       },
       "4": {
-        "total_votes": 188603,
         "dem_votes": 167143,
         "rep_votes": 21149,
         "other_votes": 311,
+        "total_votes": 188603,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Chris Chaffee",
         "winner": "Democratic",
@@ -74,43 +74,43 @@
         "margin_pct": -77.4081006134579
       },
       "5": {
-        "total_votes": 237208,
         "dem_votes": 174283,
         "rep_votes": 62601,
         "other_votes": 324,
+        "total_votes": 237208,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Chris Chaffee",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -47.08188593976595
       },
-      "2": {
-        "total_votes": 240578,
-        "dem_votes": 160652,
-        "rep_votes": 79624,
-        "other_votes": 302,
-        "dem_candidate": "Chris Van Hollen",
-        "rep_candidate": "Chris Chaffee",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -33.68055266898885
-      },
-      "1": {
-        "total_votes": 294894,
-        "dem_votes": 126313,
-        "rep_votes": 168254,
-        "other_votes": 327,
+      "6": {
+        "dem_votes": 134989,
+        "rep_votes": 153037,
+        "other_votes": 317,
+        "total_votes": 288343,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Chris Chaffee",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 14.22239855676955
+        "margin_pct": 6.259212118900059
+      },
+      "7": {
+        "dem_votes": 156046,
+        "rep_votes": 34639,
+        "other_votes": 326,
+        "total_votes": 191011,
+        "dem_candidate": "Chris Van Hollen",
+        "rep_candidate": "Chris Chaffee",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -63.56021380967588
       },
       "8": {
-        "total_votes": 253944,
         "dem_votes": 203991,
         "rep_votes": 49536,
         "other_votes": 417,
+        "total_votes": 253944,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Chris Chaffee",
         "winner": "Democratic",

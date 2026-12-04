@@ -29,252 +29,32 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 60309,
         "dem_votes": 20888,
         "rep_votes": 38205,
         "other_votes": 1216,
+        "total_votes": 60309,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 28.71379064484571
       },
-      "32": {
-        "total_votes": 45763,
-        "dem_votes": 25185,
-        "rep_votes": 19714,
-        "other_votes": 864,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -11.955072875467081
-      },
-      "12": {
-        "total_votes": 54975,
-        "dem_votes": 33814,
-        "rep_votes": 20054,
-        "other_votes": 1107,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -25.02955889040473
-      },
-      "31": {
-        "total_votes": 63581,
-        "dem_votes": 24290,
-        "rep_votes": 37974,
-        "other_votes": 1317,
+      "2": {
+        "dem_votes": 21936,
+        "rep_votes": 26766,
+        "other_votes": 962,
+        "total_votes": 49664,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 21.5221528444032
-      },
-      "33": {
-        "total_votes": 64054,
-        "dem_votes": 30408,
-        "rep_votes": 32458,
-        "other_votes": 1188,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 3.2004246417085582
-      },
-      "21": {
-        "total_votes": 43734,
-        "dem_votes": 32001,
-        "rep_votes": 11062,
-        "other_votes": 671,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -47.87808112681209
-      },
-      "30": {
-        "total_votes": 62791,
-        "dem_votes": 33287,
-        "rep_votes": 28449,
-        "other_votes": 1055,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -7.70492586517176
-      },
-      "27": {
-        "total_votes": 61019,
-        "dem_votes": 36442,
-        "rep_votes": 23893,
-        "other_votes": 684,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -20.565725429784166
-      },
-      "44": {
-        "total_votes": 58552,
-        "dem_votes": 42886,
-        "rep_votes": 14690,
-        "other_votes": 976,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -48.15548572209318
-      },
-      "10": {
-        "total_votes": 55560,
-        "dem_votes": 39978,
-        "rep_votes": 14736,
-        "other_votes": 846,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -45.43196544276458
-      },
-      "11": {
-        "total_votes": 57139,
-        "dem_votes": 33947,
-        "rep_votes": 22248,
-        "other_votes": 944,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -20.474632037662545
-      },
-      "42": {
-        "total_votes": 69287,
-        "dem_votes": 25867,
-        "rep_votes": 41550,
-        "other_votes": 1870,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 22.634837704042603
-      },
-      "43": {
-        "total_votes": 56867,
-        "dem_votes": 46988,
-        "rep_votes": 8981,
-        "other_votes": 898,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -66.83489545782264
-      },
-      "7": {
-        "total_votes": 71936,
-        "dem_votes": 27390,
-        "rep_votes": 42730,
-        "other_votes": 1816,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 21.32451067615658
-      },
-      "8": {
-        "total_votes": 52477,
-        "dem_votes": 27307,
-        "rep_votes": 23868,
-        "other_votes": 1302,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -6.553347180669626
-      },
-      "6": {
-        "total_votes": 50599,
-        "dem_votes": 22508,
-        "rep_votes": 26767,
-        "other_votes": 1324,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 8.417162394513726
-      },
-      "29": {
-        "total_votes": 55910,
-        "dem_votes": 24548,
-        "rep_votes": 30465,
-        "other_votes": 897,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 10.583079949919513
-      },
-      "36": {
-        "total_votes": 60024,
-        "dem_votes": 25246,
-        "rep_votes": 33686,
-        "other_votes": 1092,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 14.061042249766759
-      },
-      "37": {
-        "total_votes": 67095,
-        "dem_votes": 30740,
-        "rep_votes": 35416,
-        "other_votes": 939,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 6.969222743870632
-      },
-      "5": {
-        "total_votes": 60511,
-        "dem_votes": 20710,
-        "rep_votes": 38296,
-        "other_votes": 1505,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 29.062484506949147
-      },
-      "35": {
-        "total_votes": 63678,
-        "dem_votes": 21189,
-        "rep_votes": 40903,
-        "other_votes": 1586,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 30.958886899714187
-      },
-      "28": {
-        "total_votes": 56266,
-        "dem_votes": 34527,
-        "rep_votes": 21127,
-        "other_votes": 612,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -23.81544805033235
+        "margin_pct": 9.7253543814433
       },
       "3": {
-        "total_votes": 35178,
         "dem_votes": 21541,
         "rep_votes": 13063,
         "other_votes": 574,
+        "total_votes": 35178,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
@@ -282,109 +62,153 @@
         "margin_pct": -24.10028995394849
       },
       "4": {
-        "total_votes": 69838,
         "dem_votes": 30155,
         "rep_votes": 38377,
         "other_votes": 1306,
+        "total_votes": 69838,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 11.772960279503994
       },
-      "2": {
-        "total_votes": 49664,
-        "dem_votes": 21936,
-        "rep_votes": 26766,
-        "other_votes": 962,
+      "5": {
+        "dem_votes": 20710,
+        "rep_votes": 38296,
+        "other_votes": 1505,
+        "total_votes": 60511,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 9.7253543814433
+        "margin_pct": 29.062484506949147
       },
-      "15": {
-        "total_votes": 59491,
-        "dem_votes": 39639,
-        "rep_votes": 18996,
-        "other_votes": 856,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "John McCain",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -34.69936629069944
-      },
-      "34": {
-        "total_votes": 54714,
-        "dem_votes": 26657,
-        "rep_votes": 26857,
-        "other_votes": 1200,
+      "6": {
+        "dem_votes": 22508,
+        "rep_votes": 26767,
+        "other_votes": 1324,
+        "total_votes": 50599,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 0.365537156851994
+        "margin_pct": 8.417162394513726
       },
-      "13": {
-        "total_votes": 60606,
-        "dem_votes": 39030,
-        "rep_votes": 20479,
-        "other_votes": 1097,
+      "7": {
+        "dem_votes": 27390,
+        "rep_votes": 42730,
+        "other_votes": 1816,
+        "total_votes": 71936,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 21.32451067615658
+      },
+      "8": {
+        "dem_votes": 27307,
+        "rep_votes": 23868,
+        "other_votes": 1302,
+        "total_votes": 52477,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -30.60918060918061
+        "margin_pct": -6.553347180669626
       },
       "9": {
-        "total_votes": 51147,
         "dem_votes": 25232,
         "rep_votes": 24927,
         "other_votes": 988,
+        "total_votes": 51147,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -0.5963204097992062
       },
+      "10": {
+        "dem_votes": 39978,
+        "rep_votes": 14736,
+        "other_votes": 846,
+        "total_votes": 55560,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -45.43196544276458
+      },
+      "11": {
+        "dem_votes": 33947,
+        "rep_votes": 22248,
+        "other_votes": 944,
+        "total_votes": 57139,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -20.474632037662545
+      },
+      "12": {
+        "dem_votes": 33814,
+        "rep_votes": 20054,
+        "other_votes": 1107,
+        "total_votes": 54975,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -25.02955889040473
+      },
+      "13": {
+        "dem_votes": 39030,
+        "rep_votes": 20479,
+        "other_votes": 1097,
+        "total_votes": 60606,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -30.60918060918061
+      },
       "14": {
-        "total_votes": 63001,
         "dem_votes": 41366,
         "rep_votes": 20891,
         "other_votes": 744,
+        "total_votes": 63001,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -32.49948413517246
       },
-      "19": {
-        "total_votes": 53284,
-        "dem_votes": 37041,
-        "rep_votes": 15469,
-        "other_votes": 774,
+      "15": {
+        "dem_votes": 39639,
+        "rep_votes": 18996,
+        "other_votes": 856,
+        "total_votes": 59491,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -40.484948577434125
+        "margin_pct": -34.69936629069944
       },
-      "39": {
-        "total_votes": 39617,
-        "dem_votes": 28104,
-        "rep_votes": 10881,
-        "other_votes": 632,
+      "16": {
+        "dem_votes": 49297,
+        "rep_votes": 17952,
+        "other_votes": 922,
+        "total_votes": 68171,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -43.47376126410379
+        "margin_pct": -45.9799621539951
       },
       "17": {
-        "total_votes": 43016,
         "dem_votes": 30420,
         "rep_votes": 11895,
         "other_votes": 701,
+        "total_votes": 43016,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
@@ -392,54 +216,54 @@
         "margin_pct": -43.065371024734986
       },
       "18": {
-        "total_votes": 56689,
         "dem_votes": 42849,
         "rep_votes": 13032,
         "other_votes": 808,
+        "total_votes": 56689,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -52.59750568893436
       },
-      "16": {
-        "total_votes": 68171,
-        "dem_votes": 49297,
-        "rep_votes": 17952,
-        "other_votes": 922,
+      "19": {
+        "dem_votes": 37041,
+        "rep_votes": 15469,
+        "other_votes": 774,
+        "total_votes": 53284,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -45.9799621539951
+        "margin_pct": -40.484948577434125
       },
       "20": {
-        "total_votes": 51478,
         "dem_votes": 43386,
         "rep_votes": 7390,
         "other_votes": 702,
+        "total_votes": 51478,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -69.925016511908
       },
-      "47": {
-        "total_votes": 38272,
-        "dem_votes": 35225,
-        "rep_votes": 2734,
-        "other_votes": 313,
+      "21": {
+        "dem_votes": 32001,
+        "rep_votes": 11062,
+        "other_votes": 671,
+        "total_votes": 43734,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -84.89496237458194
+        "margin_pct": -47.87808112681209
       },
       "22": {
-        "total_votes": 45541,
         "dem_votes": 39304,
         "rep_votes": 5681,
         "other_votes": 556,
+        "total_votes": 45541,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
@@ -447,21 +271,32 @@
         "margin_pct": -73.83017500713642
       },
       "23": {
-        "total_votes": 54519,
         "dem_votes": 43374,
         "rep_votes": 10622,
         "other_votes": 523,
+        "total_votes": 54519,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -60.07446945101707
       },
+      "24": {
+        "dem_votes": 56296,
+        "rep_votes": 2999,
+        "other_votes": 263,
+        "total_votes": 59558,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -89.48755834648577
+      },
       "25": {
-        "total_votes": 58038,
         "dem_votes": 55455,
         "rep_votes": 2371,
         "other_votes": 212,
+        "total_votes": 58038,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
@@ -469,81 +304,246 @@
         "margin_pct": -91.46421310176092
       },
       "26": {
-        "total_votes": 66209,
         "dem_votes": 61411,
         "rep_votes": 4532,
         "other_votes": 266,
+        "total_votes": 66209,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -85.90826020631637
       },
-      "24": {
-        "total_votes": 59558,
-        "dem_votes": 56296,
-        "rep_votes": 2999,
-        "other_votes": 263,
+      "27": {
+        "dem_votes": 36442,
+        "rep_votes": 23893,
+        "other_votes": 684,
+        "total_votes": 61019,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -89.48755834648577
+        "margin_pct": -20.565725429784166
+      },
+      "28": {
+        "dem_votes": 34527,
+        "rep_votes": 21127,
+        "other_votes": 612,
+        "total_votes": 56266,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -23.81544805033235
+      },
+      "29": {
+        "dem_votes": 24548,
+        "rep_votes": 30465,
+        "other_votes": 897,
+        "total_votes": 55910,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 10.583079949919513
+      },
+      "30": {
+        "dem_votes": 33287,
+        "rep_votes": 28449,
+        "other_votes": 1055,
+        "total_votes": 62791,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -7.70492586517176
+      },
+      "31": {
+        "dem_votes": 24290,
+        "rep_votes": 37974,
+        "other_votes": 1317,
+        "total_votes": 63581,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 21.5221528444032
+      },
+      "32": {
+        "dem_votes": 25185,
+        "rep_votes": 19714,
+        "other_votes": 864,
+        "total_votes": 45763,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -11.955072875467081
+      },
+      "33": {
+        "dem_votes": 30408,
+        "rep_votes": 32458,
+        "other_votes": 1188,
+        "total_votes": 64054,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 3.2004246417085582
+      },
+      "34": {
+        "dem_votes": 26657,
+        "rep_votes": 26857,
+        "other_votes": 1200,
+        "total_votes": 54714,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 0.365537156851994
+      },
+      "35": {
+        "dem_votes": 21189,
+        "rep_votes": 40903,
+        "other_votes": 1586,
+        "total_votes": 63678,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 30.958886899714187
+      },
+      "36": {
+        "dem_votes": 25246,
+        "rep_votes": 33686,
+        "other_votes": 1092,
+        "total_votes": 60024,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 14.061042249766759
+      },
+      "37": {
+        "dem_votes": 30740,
+        "rep_votes": 35416,
+        "other_votes": 939,
+        "total_votes": 67095,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 6.969222743870632
       },
       "38": {
-        "total_votes": 56152,
         "dem_votes": 24111,
         "rep_votes": 31296,
         "other_votes": 745,
+        "total_votes": 56152,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 12.795626157572304
       },
-      "46": {
-        "total_votes": 42876,
-        "dem_votes": 31416,
-        "rep_votes": 10542,
-        "other_votes": 918,
+      "39": {
+        "dem_votes": 28104,
+        "rep_votes": 10881,
+        "other_votes": 632,
+        "total_votes": 39617,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -48.68457878533445
+        "margin_pct": -43.47376126410379
       },
       "40": {
-        "total_votes": 54806,
         "dem_votes": 50995,
         "rep_votes": 3287,
         "other_votes": 524,
+        "total_votes": 54806,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -87.04886326314637
       },
+      "41": {
+        "dem_votes": 45403,
+        "rep_votes": 6291,
+        "other_votes": 412,
+        "total_votes": 52106,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -75.06237285533336
+      },
+      "42": {
+        "dem_votes": 25867,
+        "rep_votes": 41550,
+        "other_votes": 1870,
+        "total_votes": 69287,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 22.634837704042603
+      },
+      "43": {
+        "dem_votes": 46988,
+        "rep_votes": 8981,
+        "other_votes": 898,
+        "total_votes": 56867,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -66.83489545782264
+      },
+      "44": {
+        "dem_votes": 42886,
+        "rep_votes": 14690,
+        "other_votes": 976,
+        "total_votes": 58552,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -48.15548572209318
+      },
       "45": {
-        "total_votes": 55499,
         "dem_votes": 49678,
         "rep_votes": 5260,
         "other_votes": 561,
+        "total_votes": 55499,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -80.03387448422494
       },
-      "41": {
-        "total_votes": 52106,
-        "dem_votes": 45403,
-        "rep_votes": 6291,
-        "other_votes": 412,
+      "46": {
+        "dem_votes": 31416,
+        "rep_votes": 10542,
+        "other_votes": 918,
+        "total_votes": 42876,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -75.06237285533336
+        "margin_pct": -48.68457878533445
+      },
+      "47": {
+        "dem_votes": 35225,
+        "rep_votes": 2734,
+        "other_votes": 313,
+        "total_votes": 38272,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -84.89496237458194
       }
     }
   }

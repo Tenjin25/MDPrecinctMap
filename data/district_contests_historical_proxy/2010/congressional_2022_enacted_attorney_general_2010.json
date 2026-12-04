@@ -28,93 +28,93 @@
   },
   "general": {
     "results": {
-      "6": {
-        "total_votes": 134037,
-        "dem_votes": 131118,
-        "rep_votes": 0,
-        "other_votes": 2919,
-        "dem_candidate": "Douglas F. Gansler",
-        "rep_candidate": "",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -97.82224311197655
-      },
-      "3": {
-        "total_votes": 187183,
-        "dem_votes": 182479,
-        "rep_votes": 0,
-        "other_votes": 4704,
-        "dem_candidate": "Douglas F. Gansler",
-        "rep_candidate": "",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -97.48695127228434
-      },
-      "5": {
-        "total_votes": 176266,
-        "dem_votes": 173520,
-        "rep_votes": 0,
-        "other_votes": 2746,
-        "dem_candidate": "Douglas F. Gansler",
-        "rep_candidate": "",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -98.44212723951301
-      },
-      "7": {
-        "total_votes": 173760,
-        "dem_votes": 172114,
-        "rep_votes": 0,
-        "other_votes": 1646,
-        "dem_candidate": "Douglas F. Gansler",
-        "rep_candidate": "",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -99.05271639042357
-      },
-      "2": {
-        "total_votes": 187928,
-        "dem_votes": 183816,
-        "rep_votes": 0,
-        "other_votes": 4112,
-        "dem_candidate": "Douglas F. Gansler",
-        "rep_candidate": "",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -97.81192797241496
-      },
       "1": {
-        "total_votes": 176556,
         "dem_votes": 172248,
         "rep_votes": 0,
         "other_votes": 4308,
+        "total_votes": 176556,
         "dem_candidate": "Douglas F. Gansler",
         "rep_candidate": "",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -97.5599809692109
       },
-      "8": {
-        "total_votes": 185165,
-        "dem_votes": 181293,
+      "2": {
+        "dem_votes": 183816,
         "rep_votes": 0,
-        "other_votes": 3872,
+        "other_votes": 4112,
+        "total_votes": 187928,
         "dem_candidate": "Douglas F. Gansler",
         "rep_candidate": "",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -97.90889206923555
+        "margin_pct": -97.81192797241496
+      },
+      "3": {
+        "dem_votes": 182479,
+        "rep_votes": 0,
+        "other_votes": 4704,
+        "total_votes": 187183,
+        "dem_candidate": "Douglas F. Gansler",
+        "rep_candidate": "",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -97.48695127228434
       },
       "4": {
-        "total_votes": 154100,
         "dem_votes": 153374,
         "rep_votes": 0,
         "other_votes": 726,
+        "total_votes": 154100,
         "dem_candidate": "Douglas F. Gansler",
         "rep_candidate": "",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -99.5288773523686
+      },
+      "5": {
+        "dem_votes": 173520,
+        "rep_votes": 0,
+        "other_votes": 2746,
+        "total_votes": 176266,
+        "dem_candidate": "Douglas F. Gansler",
+        "rep_candidate": "",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -98.44212723951301
+      },
+      "6": {
+        "dem_votes": 131118,
+        "rep_votes": 0,
+        "other_votes": 2919,
+        "total_votes": 134037,
+        "dem_candidate": "Douglas F. Gansler",
+        "rep_candidate": "",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -97.82224311197655
+      },
+      "7": {
+        "dem_votes": 172114,
+        "rep_votes": 0,
+        "other_votes": 1646,
+        "total_votes": 173760,
+        "dem_candidate": "Douglas F. Gansler",
+        "rep_candidate": "",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -99.05271639042357
+      },
+      "8": {
+        "dem_votes": 181293,
+        "rep_votes": 0,
+        "other_votes": 3872,
+        "total_votes": 185165,
+        "dem_candidate": "Douglas F. Gansler",
+        "rep_candidate": "",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -97.90889206923555
       }
     }
   }

@@ -29,93 +29,93 @@
   },
   "general": {
     "results": {
-      "6": {
-        "total_votes": 256210,
-        "dem_votes": 133957,
-        "rep_votes": 113845,
-        "other_votes": 8408,
-        "dem_candidate": "Wes Moore and Aruna Miller",
-        "rep_candidate": "Dan Cox and Gordana Schifanelli",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -7.849810702158385
-      },
-      "3": {
-        "total_votes": 296347,
-        "dem_votes": 183700,
-        "rep_votes": 101364,
-        "other_votes": 11283,
-        "dem_candidate": "Wes Moore and Aruna Miller",
-        "rep_candidate": "Dan Cox and Gordana Schifanelli",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -27.78364552365976
-      },
-      "7": {
-        "total_votes": 185297,
-        "dem_votes": 150375,
-        "rep_votes": 28474,
-        "other_votes": 6448,
-        "dem_candidate": "Wes Moore and Aruna Miller",
-        "rep_candidate": "Dan Cox and Gordana Schifanelli",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -65.78681791934031
-      },
-      "5": {
-        "total_votes": 271780,
-        "dem_votes": 178566,
-        "rep_votes": 85542,
-        "other_votes": 7672,
-        "dem_candidate": "Wes Moore and Aruna Miller",
-        "rep_candidate": "Dan Cox and Gordana Schifanelli",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -34.22768415630289
-      },
-      "2": {
-        "total_votes": 268509,
-        "dem_votes": 162508,
-        "rep_votes": 95499,
-        "other_votes": 10502,
-        "dem_candidate": "Wes Moore and Aruna Miller",
-        "rep_candidate": "Dan Cox and Gordana Schifanelli",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -24.95596050784145
-      },
       "1": {
-        "total_votes": 294376,
         "dem_votes": 124427,
         "rep_votes": 158955,
         "other_votes": 10994,
+        "total_votes": 294376,
         "dem_candidate": "Wes Moore and Aruna Miller",
         "rep_candidate": "Dan Cox and Gordana Schifanelli",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 11.72921705573824
       },
-      "8": {
-        "total_votes": 266302,
-        "dem_votes": 212592,
-        "rep_votes": 46256,
-        "other_votes": 7454,
+      "2": {
+        "dem_votes": 162508,
+        "rep_votes": 95499,
+        "other_votes": 10502,
+        "total_votes": 268509,
         "dem_candidate": "Wes Moore and Aruna Miller",
         "rep_candidate": "Dan Cox and Gordana Schifanelli",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -62.461415986361345
+        "margin_pct": -24.95596050784145
+      },
+      "3": {
+        "dem_votes": 183700,
+        "rep_votes": 101364,
+        "other_votes": 11283,
+        "total_votes": 296347,
+        "dem_candidate": "Wes Moore and Aruna Miller",
+        "rep_candidate": "Dan Cox and Gordana Schifanelli",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -27.78364552365976
       },
       "4": {
-        "total_votes": 166402,
         "dem_votes": 147819,
         "rep_votes": 14065,
         "other_votes": 4518,
+        "total_votes": 166402,
         "dem_candidate": "Wes Moore and Aruna Miller",
         "rep_candidate": "Dan Cox and Gordana Schifanelli",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -80.38004350909243
+      },
+      "5": {
+        "dem_votes": 178566,
+        "rep_votes": 85542,
+        "other_votes": 7672,
+        "total_votes": 271780,
+        "dem_candidate": "Wes Moore and Aruna Miller",
+        "rep_candidate": "Dan Cox and Gordana Schifanelli",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -34.22768415630289
+      },
+      "6": {
+        "dem_votes": 133957,
+        "rep_votes": 113845,
+        "other_votes": 8408,
+        "total_votes": 256210,
+        "dem_candidate": "Wes Moore and Aruna Miller",
+        "rep_candidate": "Dan Cox and Gordana Schifanelli",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -7.849810702158385
+      },
+      "7": {
+        "dem_votes": 150375,
+        "rep_votes": 28474,
+        "other_votes": 6448,
+        "total_votes": 185297,
+        "dem_candidate": "Wes Moore and Aruna Miller",
+        "rep_candidate": "Dan Cox and Gordana Schifanelli",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -65.78681791934031
+      },
+      "8": {
+        "dem_votes": 212592,
+        "rep_votes": 46256,
+        "other_votes": 7454,
+        "total_votes": 266302,
+        "dem_candidate": "Wes Moore and Aruna Miller",
+        "rep_candidate": "Dan Cox and Gordana Schifanelli",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -62.461415986361345
       }
     }
   }

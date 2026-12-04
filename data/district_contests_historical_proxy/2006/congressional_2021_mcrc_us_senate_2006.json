@@ -28,11 +28,66 @@
   },
   "general": {
     "results": {
+      "1": {
+        "dem_votes": 96093,
+        "rep_votes": 161810,
+        "other_votes": 4579,
+        "total_votes": 262482,
+        "dem_candidate": "Benjamin L. Cardin",
+        "rep_candidate": "Michael S. Steele",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 25.0367644257511
+      },
+      "2": {
+        "dem_votes": 133805,
+        "rep_votes": 110874,
+        "other_votes": 4618,
+        "total_votes": 249297,
+        "dem_candidate": "Benjamin L. Cardin",
+        "rep_candidate": "Michael S. Steele",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -9.198265522649692
+      },
+      "3": {
+        "dem_votes": 121623,
+        "rep_votes": 127946,
+        "other_votes": 4181,
+        "total_votes": 253750,
+        "dem_candidate": "Benjamin L. Cardin",
+        "rep_candidate": "Michael S. Steele",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 2.491822660098522
+      },
+      "4": {
+        "dem_votes": 121874,
+        "rep_votes": 41751,
+        "other_votes": 2161,
+        "total_votes": 165786,
+        "dem_candidate": "Benjamin L. Cardin",
+        "rep_candidate": "Michael S. Steele",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -48.32917134136779
+      },
+      "5": {
+        "dem_votes": 118674,
+        "rep_votes": 70816,
+        "other_votes": 2228,
+        "total_votes": 191718,
+        "dem_candidate": "Benjamin L. Cardin",
+        "rep_candidate": "Michael S. Steele",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -24.962705640576264
+      },
       "6": {
-        "total_votes": 228529,
         "dem_votes": 85309,
         "rep_votes": 139572,
         "other_votes": 3648,
+        "total_votes": 228529,
         "dem_candidate": "Benjamin L. Cardin",
         "rep_candidate": "Michael S. Steele",
         "winner": "Republican",
@@ -40,81 +95,26 @@
         "margin_pct": 23.744470067256234
       },
       "7": {
-        "total_votes": 198882,
         "dem_votes": 134712,
         "rep_votes": 59826,
         "other_votes": 4344,
+        "total_votes": 198882,
         "dem_candidate": "Benjamin L. Cardin",
         "rep_candidate": "Michael S. Steele",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -37.65348296980119
       },
-      "3": {
-        "total_votes": 253750,
-        "dem_votes": 121623,
-        "rep_votes": 127946,
-        "other_votes": 4181,
-        "dem_candidate": "Benjamin L. Cardin",
-        "rep_candidate": "Michael S. Steele",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 2.491822660098522
-      },
-      "2": {
-        "total_votes": 249297,
-        "dem_votes": 133805,
-        "rep_votes": 110874,
-        "other_votes": 4618,
-        "dem_candidate": "Benjamin L. Cardin",
-        "rep_candidate": "Michael S. Steele",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -9.198265522649692
-      },
-      "1": {
-        "total_votes": 262482,
-        "dem_votes": 96093,
-        "rep_votes": 161810,
-        "other_votes": 4579,
-        "dem_candidate": "Benjamin L. Cardin",
-        "rep_candidate": "Michael S. Steele",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 25.0367644257511
-      },
-      "5": {
-        "total_votes": 191718,
-        "dem_votes": 118674,
-        "rep_votes": 70816,
-        "other_votes": 2228,
-        "dem_candidate": "Benjamin L. Cardin",
-        "rep_candidate": "Michael S. Steele",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -24.962705640576264
-      },
       "8": {
-        "total_votes": 230961,
         "dem_votes": 153582,
         "rep_votes": 74757,
         "other_votes": 2622,
+        "total_votes": 230961,
         "dem_candidate": "Benjamin L. Cardin",
         "rep_candidate": "Michael S. Steele",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -34.12913868575214
-      },
-      "4": {
-        "total_votes": 165786,
-        "dem_votes": 121874,
-        "rep_votes": 41751,
-        "other_votes": 2161,
-        "dem_candidate": "Benjamin L. Cardin",
-        "rep_candidate": "Michael S. Steele",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -48.32917134136779
       }
     }
   }

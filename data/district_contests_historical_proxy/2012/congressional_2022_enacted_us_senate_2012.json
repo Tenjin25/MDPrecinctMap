@@ -28,93 +28,93 @@
   },
   "general": {
     "results": {
-      "6": {
-        "total_votes": 304940,
-        "dem_votes": 131873,
-        "rep_votes": 122559,
-        "other_votes": 50508,
-        "dem_candidate": "Ben Cardin",
-        "rep_candidate": "Daniel John Bongino",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -3.054371351741326
-      },
-      "3": {
-        "total_votes": 345609,
-        "dem_votes": 160898,
-        "rep_votes": 117917,
-        "other_votes": 66794,
-        "dem_candidate": "Ben Cardin",
-        "rep_candidate": "Daniel John Bongino",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -12.436308082254802
-      },
-      "5": {
-        "total_votes": 335883,
-        "dem_votes": 188419,
-        "rep_votes": 87145,
-        "other_votes": 60319,
-        "dem_candidate": "Ben Cardin",
-        "rep_candidate": "Daniel John Bongino",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -30.15157063620368
-      },
-      "7": {
-        "total_votes": 312527,
-        "dem_votes": 227527,
-        "rep_votes": 30669,
-        "other_votes": 54331,
-        "dem_candidate": "Ben Cardin",
-        "rep_candidate": "Daniel John Bongino",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -62.98911774022724
-      },
-      "2": {
-        "total_votes": 358178,
-        "dem_votes": 172340,
-        "rep_votes": 106131,
-        "other_votes": 79707,
-        "dem_candidate": "Ben Cardin",
-        "rep_candidate": "Daniel John Bongino",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -18.4849432405117
-      },
       "1": {
-        "total_votes": 351243,
         "dem_votes": 128153,
         "rep_votes": 142006,
         "other_votes": 81084,
+        "total_votes": 351243,
         "dem_candidate": "Ben Cardin",
         "rep_candidate": "Daniel John Bongino",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 3.94399318989987
       },
-      "8": {
-        "total_votes": 342498,
-        "dem_votes": 231718,
-        "rep_votes": 69377,
-        "other_votes": 41403,
+      "2": {
+        "dem_votes": 172340,
+        "rep_votes": 106131,
+        "other_votes": 79707,
+        "total_votes": 358178,
         "dem_candidate": "Ben Cardin",
         "rep_candidate": "Daniel John Bongino",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -47.39910889990598
+        "margin_pct": -18.4849432405117
+      },
+      "3": {
+        "dem_votes": 160898,
+        "rep_votes": 117917,
+        "other_votes": 66794,
+        "total_votes": 345609,
+        "dem_candidate": "Ben Cardin",
+        "rep_candidate": "Daniel John Bongino",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -12.436308082254802
       },
       "4": {
-        "total_votes": 282356,
         "dem_votes": 233263,
         "rep_votes": 17508,
         "other_votes": 31585,
+        "total_votes": 282356,
         "dem_candidate": "Ben Cardin",
         "rep_candidate": "Daniel John Bongino",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -76.41240136565187
+      },
+      "5": {
+        "dem_votes": 188419,
+        "rep_votes": 87145,
+        "other_votes": 60319,
+        "total_votes": 335883,
+        "dem_candidate": "Ben Cardin",
+        "rep_candidate": "Daniel John Bongino",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -30.15157063620368
+      },
+      "6": {
+        "dem_votes": 131873,
+        "rep_votes": 122559,
+        "other_votes": 50508,
+        "total_votes": 304940,
+        "dem_candidate": "Ben Cardin",
+        "rep_candidate": "Daniel John Bongino",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -3.054371351741326
+      },
+      "7": {
+        "dem_votes": 227527,
+        "rep_votes": 30669,
+        "other_votes": 54331,
+        "total_votes": 312527,
+        "dem_candidate": "Ben Cardin",
+        "rep_candidate": "Daniel John Bongino",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -62.98911774022724
+      },
+      "8": {
+        "dem_votes": 231718,
+        "rep_votes": 69377,
+        "other_votes": 41403,
+        "total_votes": 342498,
+        "dem_candidate": "Ben Cardin",
+        "rep_candidate": "Daniel John Bongino",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -47.39910889990598
       }
     }
   }

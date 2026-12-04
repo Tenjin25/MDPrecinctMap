@@ -29,33 +29,33 @@
   },
   "general": {
     "results": {
-      "6": {
-        "total_votes": 285283,
-        "dem_votes": 130522,
-        "rep_votes": 154431,
-        "other_votes": 330,
+      "1": {
+        "dem_votes": 122260,
+        "rep_votes": 170098,
+        "other_votes": 358,
+        "total_votes": 292716,
         "dem_candidate": "Anthony G. Brown",
         "rep_candidate": "Michael Anthony Peroutka",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 8.380800818836033
+        "margin_pct": 16.342803263231254
       },
-      "7": {
-        "total_votes": 190392,
-        "dem_votes": 154354,
-        "rep_votes": 35680,
-        "other_votes": 358,
+      "2": {
+        "dem_votes": 156648,
+        "rep_votes": 82360,
+        "other_votes": 412,
+        "total_votes": 239420,
         "dem_candidate": "Anthony G. Brown",
         "rep_candidate": "Michael Anthony Peroutka",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -62.33140047901172
+        "margin_pct": -31.02831843622087
       },
       "3": {
-        "total_votes": 304080,
         "dem_votes": 188595,
         "rep_votes": 114895,
         "other_votes": 590,
+        "total_votes": 304080,
         "dem_candidate": "Anthony G. Brown",
         "rep_candidate": "Michael Anthony Peroutka",
         "winner": "Democratic",
@@ -63,10 +63,10 @@
         "margin_pct": -24.237042883451725
       },
       "4": {
-        "total_votes": 186093,
         "dem_votes": 164758,
         "rep_votes": 21037,
         "other_votes": 298,
+        "total_votes": 186093,
         "dem_candidate": "Anthony G. Brown",
         "rep_candidate": "Michael Anthony Peroutka",
         "winner": "Democratic",
@@ -74,43 +74,43 @@
         "margin_pct": -77.23073946897519
       },
       "5": {
-        "total_votes": 234656,
         "dem_votes": 172638,
         "rep_votes": 61777,
         "other_votes": 241,
+        "total_votes": 234656,
         "dem_candidate": "Anthony G. Brown",
         "rep_candidate": "Michael Anthony Peroutka",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -47.24405086594845
       },
-      "2": {
-        "total_votes": 239420,
-        "dem_votes": 156648,
-        "rep_votes": 82360,
-        "other_votes": 412,
-        "dem_candidate": "Anthony G. Brown",
-        "rep_candidate": "Michael Anthony Peroutka",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -31.02831843622087
-      },
-      "1": {
-        "total_votes": 292716,
-        "dem_votes": 122260,
-        "rep_votes": 170098,
-        "other_votes": 358,
+      "6": {
+        "dem_votes": 130522,
+        "rep_votes": 154431,
+        "other_votes": 330,
+        "total_votes": 285283,
         "dem_candidate": "Anthony G. Brown",
         "rep_candidate": "Michael Anthony Peroutka",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 16.342803263231254
+        "margin_pct": 8.380800818836033
+      },
+      "7": {
+        "dem_votes": 154354,
+        "rep_votes": 35680,
+        "other_votes": 358,
+        "total_votes": 190392,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "Michael Anthony Peroutka",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -62.33140047901172
       },
       "8": {
-        "total_votes": 249650,
         "dem_votes": 197643,
         "rep_votes": 51632,
         "other_votes": 375,
+        "total_votes": 249650,
         "dem_candidate": "Anthony G. Brown",
         "rep_candidate": "Michael Anthony Peroutka",
         "winner": "Democratic",

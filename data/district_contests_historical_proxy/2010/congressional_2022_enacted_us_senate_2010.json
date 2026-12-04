@@ -28,93 +28,93 @@
   },
   "general": {
     "results": {
-      "6": {
-        "total_votes": 198744,
-        "dem_votes": 99637,
-        "rep_votes": 93883,
-        "other_votes": 5224,
-        "dem_candidate": "Barbara A. Mikulski",
-        "rep_candidate": "Eric Wargotz",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -2.8951817413355876
-      },
-      "3": {
-        "total_votes": 262252,
-        "dem_votes": 141414,
-        "rep_votes": 114965,
-        "other_votes": 5873,
-        "dem_candidate": "Barbara A. Mikulski",
-        "rep_candidate": "Eric Wargotz",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -10.085337766728184
-      },
-      "5": {
-        "total_votes": 229119,
-        "dem_votes": 146058,
-        "rep_votes": 79129,
-        "other_votes": 3932,
-        "dem_candidate": "Barbara A. Mikulski",
-        "rep_candidate": "Eric Wargotz",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -29.21145780140451
-      },
-      "7": {
-        "total_votes": 209640,
-        "dem_votes": 170877,
-        "rep_votes": 34728,
-        "other_votes": 4035,
-        "dem_candidate": "Barbara A. Mikulski",
-        "rep_candidate": "Eric Wargotz",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -64.94419004006869
-      },
-      "2": {
-        "total_votes": 268277,
-        "dem_votes": 144463,
-        "rep_votes": 117634,
-        "other_votes": 6180,
-        "dem_candidate": "Barbara A. Mikulski",
-        "rep_candidate": "Eric Wargotz",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -10.000484573780085
-      },
       "1": {
-        "total_votes": 268570,
         "dem_votes": 122837,
         "rep_votes": 139522,
         "other_votes": 6211,
+        "total_votes": 268570,
         "dem_candidate": "Barbara A. Mikulski",
         "rep_candidate": "Eric Wargotz",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 6.21253304538854
       },
-      "8": {
-        "total_votes": 227827,
-        "dem_votes": 163674,
-        "rep_votes": 60199,
-        "other_votes": 3954,
+      "2": {
+        "dem_votes": 144463,
+        "rep_votes": 117634,
+        "other_votes": 6180,
+        "total_votes": 268277,
         "dem_candidate": "Barbara A. Mikulski",
         "rep_candidate": "Eric Wargotz",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -45.41823401089423
+        "margin_pct": -10.000484573780085
+      },
+      "3": {
+        "dem_votes": 141414,
+        "rep_votes": 114965,
+        "other_votes": 5873,
+        "total_votes": 262252,
+        "dem_candidate": "Barbara A. Mikulski",
+        "rep_candidate": "Eric Wargotz",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -10.085337766728184
       },
       "4": {
-        "total_votes": 169431,
         "dem_votes": 151791,
         "rep_votes": 15816,
         "other_votes": 1824,
+        "total_votes": 169431,
         "dem_candidate": "Barbara A. Mikulski",
         "rep_candidate": "Eric Wargotz",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -80.25390867078633
+      },
+      "5": {
+        "dem_votes": 146058,
+        "rep_votes": 79129,
+        "other_votes": 3932,
+        "total_votes": 229119,
+        "dem_candidate": "Barbara A. Mikulski",
+        "rep_candidate": "Eric Wargotz",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -29.21145780140451
+      },
+      "6": {
+        "dem_votes": 99637,
+        "rep_votes": 93883,
+        "other_votes": 5224,
+        "total_votes": 198744,
+        "dem_candidate": "Barbara A. Mikulski",
+        "rep_candidate": "Eric Wargotz",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -2.8951817413355876
+      },
+      "7": {
+        "dem_votes": 170877,
+        "rep_votes": 34728,
+        "other_votes": 4035,
+        "total_votes": 209640,
+        "dem_candidate": "Barbara A. Mikulski",
+        "rep_candidate": "Eric Wargotz",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -64.94419004006869
+      },
+      "8": {
+        "dem_votes": 163674,
+        "rep_votes": 60199,
+        "other_votes": 3954,
+        "total_votes": 227827,
+        "dem_candidate": "Barbara A. Mikulski",
+        "rep_candidate": "Eric Wargotz",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -45.41823401089423
       }
     }
   }

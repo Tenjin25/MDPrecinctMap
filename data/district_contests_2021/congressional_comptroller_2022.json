@@ -29,33 +29,33 @@
   },
   "general": {
     "results": {
-      "6": {
-        "total_votes": 285229,
-        "dem_votes": 121547,
-        "rep_votes": 163480,
-        "other_votes": 202,
+      "1": {
+        "dem_votes": 111598,
+        "rep_votes": 181084,
+        "other_votes": 447,
+        "total_votes": 293129,
         "dem_candidate": "Brooke Elizabeth Lierman",
         "rep_candidate": "Barry Glassman",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 14.701520532624663
+        "margin_pct": 23.70492172388266
       },
-      "7": {
-        "total_votes": 190630,
-        "dem_votes": 149005,
-        "rep_votes": 41305,
-        "other_votes": 320,
+      "2": {
+        "dem_votes": 149139,
+        "rep_votes": 91110,
+        "other_votes": 255,
+        "total_votes": 240504,
         "dem_candidate": "Brooke Elizabeth Lierman",
         "rep_candidate": "Barry Glassman",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -56.49687877039291
+        "margin_pct": -24.128081029837343
       },
       "3": {
-        "total_votes": 305227,
         "dem_votes": 175347,
         "rep_votes": 129646,
         "other_votes": 234,
+        "total_votes": 305227,
         "dem_candidate": "Brooke Elizabeth Lierman",
         "rep_candidate": "Barry Glassman",
         "winner": "Democratic",
@@ -63,10 +63,10 @@
         "margin_pct": -14.972790742627618
       },
       "4": {
-        "total_votes": 186510,
         "dem_votes": 160960,
         "rep_votes": 25278,
         "other_votes": 272,
+        "total_votes": 186510,
         "dem_candidate": "Brooke Elizabeth Lierman",
         "rep_candidate": "Barry Glassman",
         "winner": "Democratic",
@@ -74,43 +74,43 @@
         "margin_pct": -72.74784193877004
       },
       "5": {
-        "total_votes": 234639,
         "dem_votes": 168296,
         "rep_votes": 66059,
         "other_votes": 284,
+        "total_votes": 234639,
         "dem_candidate": "Brooke Elizabeth Lierman",
         "rep_candidate": "Barry Glassman",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -43.57204045363303
       },
-      "2": {
-        "total_votes": 240504,
-        "dem_votes": 149139,
-        "rep_votes": 91110,
-        "other_votes": 255,
-        "dem_candidate": "Brooke Elizabeth Lierman",
-        "rep_candidate": "Barry Glassman",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -24.128081029837343
-      },
-      "1": {
-        "total_votes": 293129,
-        "dem_votes": 111598,
-        "rep_votes": 181084,
-        "other_votes": 447,
+      "6": {
+        "dem_votes": 121547,
+        "rep_votes": 163480,
+        "other_votes": 202,
+        "total_votes": 285229,
         "dem_candidate": "Brooke Elizabeth Lierman",
         "rep_candidate": "Barry Glassman",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 23.70492172388266
+        "margin_pct": 14.701520532624663
+      },
+      "7": {
+        "dem_votes": 149005,
+        "rep_votes": 41305,
+        "other_votes": 320,
+        "total_votes": 190630,
+        "dem_candidate": "Brooke Elizabeth Lierman",
+        "rep_candidate": "Barry Glassman",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -56.49687877039291
       },
       "8": {
-        "total_votes": 250842,
         "dem_votes": 187152,
         "rep_votes": 63460,
         "other_votes": 230,
+        "total_votes": 250842,
         "dem_candidate": "Brooke Elizabeth Lierman",
         "rep_candidate": "Barry Glassman",
         "winner": "Democratic",

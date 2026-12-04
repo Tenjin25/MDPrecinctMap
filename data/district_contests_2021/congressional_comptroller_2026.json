@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "status": "modern_precinct_crosswalk",
+    "scope": "congressional",
+    "contest_type": "comptroller",
+    "year": 2026,
+    "district_lines_year": 2021,
+    "vtd_vintage": 2020,
+    "generated_at_utc": "2026-12-04T05:42:49.556093+00:00",
+    "source": "Maryland SBE 2026 precinct returns via 2020-block official-BEF crosswalk",
+    "input_file": "data/openelections/md_sbe/20261103__md__general__precinct.csv",
+    "crosswalk": [
+      "data/crosswalks_bef/precinct_to_congressional_2021_mcrc.csv",
+      "data/crosswalks_vtd20/precinct2024_to_vtd20.csv"
+    ],
+    "county_constrained_aggregation": true,
+    "county_constrained_method": "Preserve each county/party total exactly; bridge 2024 precincts through VTD20 to the MCRC crosswalk; allocate remaining unmatched precincts with county-local evidence; largest-remainder round within each county/party; then sum county contributions into districts.",
+    "diagnostics": {
+      "input_votes": 2229263.0,
+      "direct_geographic_votes": 2220149.0,
+      "unmatched_geographic_votes": 9114.0,
+      "imputed_votes": 9114.0,
+      "pseudo_votes": 0.0,
+      "allocated_votes": 2229263,
+      "matched_precinct_keys": 1949,
+      "unmatched_precinct_keys": 30,
+      "county_total_checks": 72,
+      "direct_vote_coverage_pct": 99.5911653313225,
+      "direct_geographic_vote_coverage_pct": 99.5911653313225,
+      "legacy_bef_votes": 2157801,
+      "2024_vtd20_bridge_votes": 62348,
+      "county_imputation_votes": 9114,
+      "legacy_bef_precincts": 1822,
+      "2024_vtd20_bridge_precincts": 127,
+      "county_imputation_precincts": 30
+    }
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 143672,
+        "rep_votes": 168781,
+        "other_votes": 239,
+        "total_votes": 312692,
+        "dem_candidate": "Brooke Elizabeth Lierman",
+        "rep_candidate": "Sonya Dunn",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 8.029946400931268
+      },
+      "2": {
+        "dem_votes": 187922,
+        "rep_votes": 78301,
+        "other_votes": 253,
+        "total_votes": 266476,
+        "dem_candidate": "Brooke Elizabeth Lierman",
+        "rep_candidate": "Sonya Dunn",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -41.13728816103514
+      },
+      "3": {
+        "dem_votes": 216670,
+        "rep_votes": 107866,
+        "other_votes": 329,
+        "total_votes": 324865,
+        "dem_candidate": "Brooke Elizabeth Lierman",
+        "rep_candidate": "Sonya Dunn",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -33.49206593508073
+      },
+      "4": {
+        "dem_votes": 207895,
+        "rep_votes": 21503,
+        "other_votes": 259,
+        "total_votes": 229657,
+        "dem_candidate": "Brooke Elizabeth Lierman",
+        "rep_candidate": "Sonya Dunn",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -81.16103580557092
+      },
+      "5": {
+        "dem_votes": 225760,
+        "rep_votes": 64038,
+        "other_votes": 271,
+        "total_votes": 290069,
+        "dem_candidate": "Brooke Elizabeth Lierman",
+        "rep_candidate": "Sonya Dunn",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -55.752941541495304
+      },
+      "6": {
+        "dem_votes": 156656,
+        "rep_votes": 146235,
+        "other_votes": 210,
+        "total_votes": 303101,
+        "dem_candidate": "Brooke Elizabeth Lierman",
+        "rep_candidate": "Sonya Dunn",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -3.4381278847644845
+      },
+      "7": {
+        "dem_votes": 187400,
+        "rep_votes": 35667,
+        "other_votes": 306,
+        "total_votes": 223373,
+        "dem_candidate": "Brooke Elizabeth Lierman",
+        "rep_candidate": "Sonya Dunn",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -67.92808441485766
+      },
+      "8": {
+        "dem_votes": 228350,
+        "rep_votes": 50349,
+        "other_votes": 331,
+        "total_votes": 279030,
+        "dem_candidate": "Brooke Elizabeth Lierman",
+        "rep_candidate": "Sonya Dunn",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -63.79278213812135
+      }
+    }
+  }
+}

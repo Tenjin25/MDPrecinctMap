@@ -79,10 +79,10 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 301012,
         "dem_votes": 171933,
         "rep_votes": 128793,
         "other_votes": 286,
+        "total_votes": 301012,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "Anjali Reed Phukan",
         "winner": "Democratic",
@@ -90,10 +90,10 @@
         "margin_pct": -14.331654551977993
       },
       "2": {
-        "total_votes": 302980,
         "dem_votes": 210009,
         "rep_votes": 92564,
         "other_votes": 407,
+        "total_votes": 302980,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "Anjali Reed Phukan",
         "winner": "Democratic",
@@ -101,10 +101,10 @@
         "margin_pct": -38.76328470526108
       },
       "3": {
-        "total_votes": 313320,
         "dem_votes": 210962,
         "rep_votes": 101928,
         "other_votes": 430,
+        "total_votes": 313320,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "Anjali Reed Phukan",
         "winner": "Democratic",
@@ -112,10 +112,10 @@
         "margin_pct": -34.79956593897613
       },
       "4": {
-        "total_votes": 231080,
         "dem_votes": 211311,
         "rep_votes": 19453,
         "other_votes": 316,
+        "total_votes": 231080,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "Anjali Reed Phukan",
         "winner": "Democratic",
@@ -123,10 +123,10 @@
         "margin_pct": -83.02665743465467
       },
       "5": {
-        "total_votes": 291383,
         "dem_votes": 207053,
         "rep_votes": 83994,
         "other_votes": 336,
+        "total_votes": 291383,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "Anjali Reed Phukan",
         "winner": "Democratic",
@@ -134,10 +134,10 @@
         "margin_pct": -42.23273149085568
       },
       "6": {
-        "total_votes": 268218,
         "dem_votes": 163337,
         "rep_votes": 104613,
         "other_votes": 268,
+        "total_votes": 268218,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "Anjali Reed Phukan",
         "winner": "Democratic",
@@ -145,10 +145,10 @@
         "margin_pct": -21.89413089352691
       },
       "7": {
-        "total_votes": 233002,
         "dem_votes": 199036,
         "rep_votes": 33397,
         "other_votes": 569,
+        "total_votes": 233002,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "Anjali Reed Phukan",
         "winner": "Democratic",
@@ -156,10 +156,10 @@
         "margin_pct": -71.0890893640398
       },
       "8": {
-        "total_votes": 307243,
         "dem_votes": 246623,
         "rep_votes": 60129,
         "other_votes": 491,
+        "total_votes": 307243,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "Anjali Reed Phukan",
         "winner": "Democratic",

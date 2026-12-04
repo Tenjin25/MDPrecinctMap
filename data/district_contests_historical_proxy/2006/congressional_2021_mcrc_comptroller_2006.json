@@ -28,11 +28,66 @@
   },
   "general": {
     "results": {
+      "1": {
+        "dem_votes": 106351,
+        "rep_votes": 146012,
+        "other_votes": 425,
+        "total_votes": 252788,
+        "dem_candidate": "Peter Franchot",
+        "rep_candidate": "Anne M. McCarthy",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 15.68943146035413
+      },
+      "2": {
+        "dem_votes": 142582,
+        "rep_votes": 99000,
+        "other_votes": 716,
+        "total_votes": 242298,
+        "dem_candidate": "Peter Franchot",
+        "rep_candidate": "Anne M. McCarthy",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -17.98694169989022
+      },
+      "3": {
+        "dem_votes": 127295,
+        "rep_votes": 118240,
+        "other_votes": 610,
+        "total_votes": 246145,
+        "dem_candidate": "Peter Franchot",
+        "rep_candidate": "Anne M. McCarthy",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -3.6787259542139794
+      },
+      "4": {
+        "dem_votes": 128714,
+        "rep_votes": 33128,
+        "other_votes": 263,
+        "total_votes": 162105,
+        "dem_candidate": "Peter Franchot",
+        "rep_candidate": "Anne M. McCarthy",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -58.96548533358009
+      },
+      "5": {
+        "dem_votes": 127426,
+        "rep_votes": 58084,
+        "other_votes": 193,
+        "total_votes": 185703,
+        "dem_candidate": "Peter Franchot",
+        "rep_candidate": "Anne M. McCarthy",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -37.34026913943232
+      },
       "6": {
-        "total_votes": 218059,
         "dem_votes": 89077,
         "rep_votes": 128573,
         "other_votes": 409,
+        "total_votes": 218059,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "Anne M. McCarthy",
         "winner": "Republican",
@@ -40,81 +95,26 @@
         "margin_pct": 18.11252917788305
       },
       "7": {
-        "total_votes": 192121,
         "dem_votes": 141609,
         "rep_votes": 49972,
         "other_votes": 540,
+        "total_votes": 192121,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "Anne M. McCarthy",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -47.697544776468995
       },
-      "3": {
-        "total_votes": 246145,
-        "dem_votes": 127295,
-        "rep_votes": 118240,
-        "other_votes": 610,
-        "dem_candidate": "Peter Franchot",
-        "rep_candidate": "Anne M. McCarthy",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -3.6787259542139794
-      },
-      "2": {
-        "total_votes": 242298,
-        "dem_votes": 142582,
-        "rep_votes": 99000,
-        "other_votes": 716,
-        "dem_candidate": "Peter Franchot",
-        "rep_candidate": "Anne M. McCarthy",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -17.98694169989022
-      },
-      "1": {
-        "total_votes": 252788,
-        "dem_votes": 106351,
-        "rep_votes": 146012,
-        "other_votes": 425,
-        "dem_candidate": "Peter Franchot",
-        "rep_candidate": "Anne M. McCarthy",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 15.68943146035413
-      },
-      "5": {
-        "total_votes": 185703,
-        "dem_votes": 127426,
-        "rep_votes": 58084,
-        "other_votes": 193,
-        "dem_candidate": "Peter Franchot",
-        "rep_candidate": "Anne M. McCarthy",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -37.34026913943232
-      },
       "8": {
-        "total_votes": 225039,
         "dem_votes": 153730,
         "rep_votes": 71018,
         "other_votes": 291,
+        "total_votes": 225039,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "Anne M. McCarthy",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -36.75451810575056
-      },
-      "4": {
-        "total_votes": 162105,
-        "dem_votes": 128714,
-        "rep_votes": 33128,
-        "other_votes": 263,
-        "dem_candidate": "Peter Franchot",
-        "rep_candidate": "Anne M. McCarthy",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -58.96548533358009
       }
     }
   }

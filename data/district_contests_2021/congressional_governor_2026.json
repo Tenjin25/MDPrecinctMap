@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "status": "modern_precinct_crosswalk",
+    "scope": "congressional",
+    "contest_type": "governor",
+    "year": 2026,
+    "district_lines_year": 2021,
+    "vtd_vintage": 2020,
+    "generated_at_utc": "2026-12-04T05:42:49.556093+00:00",
+    "source": "Maryland SBE 2026 precinct returns via 2020-block official-BEF crosswalk",
+    "input_file": "data/openelections/md_sbe/20261103__md__general__precinct.csv",
+    "crosswalk": [
+      "data/crosswalks_bef/precinct_to_congressional_2021_mcrc.csv",
+      "data/crosswalks_vtd20/precinct2024_to_vtd20.csv"
+    ],
+    "county_constrained_aggregation": true,
+    "county_constrained_method": "Preserve each county/party total exactly; bridge 2024 precincts through VTD20 to the MCRC crosswalk; allocate remaining unmatched precincts with county-local evidence; largest-remainder round within each county/party; then sum county contributions into districts.",
+    "diagnostics": {
+      "input_votes": 2260605.0,
+      "direct_geographic_votes": 2251397.0,
+      "unmatched_geographic_votes": 9208.0,
+      "imputed_votes": 9208.0,
+      "pseudo_votes": 0.0,
+      "allocated_votes": 2260605,
+      "matched_precinct_keys": 1949,
+      "unmatched_precinct_keys": 30,
+      "county_total_checks": 72,
+      "direct_vote_coverage_pct": 99.59267541211312,
+      "direct_geographic_vote_coverage_pct": 99.59267541211312,
+      "legacy_bef_votes": 2188157,
+      "2024_vtd20_bridge_votes": 63240,
+      "county_imputation_votes": 9208,
+      "legacy_bef_precincts": 1822,
+      "2024_vtd20_bridge_precincts": 127,
+      "county_imputation_precincts": 30
+    }
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 129207,
+        "rep_votes": 175468,
+        "other_votes": 13203,
+        "total_votes": 317878,
+        "dem_candidate": "Wes Moore",
+        "rep_candidate": "Dan Cox",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 14.553067529052027
+      },
+      "2": {
+        "dem_votes": 172959,
+        "rep_votes": 84036,
+        "other_votes": 13368,
+        "total_votes": 270363,
+        "dem_candidate": "Wes Moore",
+        "rep_candidate": "Dan Cox",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -32.89022536367772
+      },
+      "3": {
+        "dem_votes": 205884,
+        "rep_votes": 108344,
+        "other_votes": 14617,
+        "total_votes": 328845,
+        "dem_candidate": "Wes Moore",
+        "rep_candidate": "Dan Cox",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -29.661390624762422
+      },
+      "4": {
+        "dem_votes": 202846,
+        "rep_votes": 19636,
+        "other_votes": 9899,
+        "total_votes": 232381,
+        "dem_candidate": "Wes Moore",
+        "rep_candidate": "Dan Cox",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -78.84035269664903
+      },
+      "5": {
+        "dem_votes": 217498,
+        "rep_votes": 64463,
+        "other_votes": 11668,
+        "total_votes": 293629,
+        "dem_candidate": "Wes Moore",
+        "rep_candidate": "Dan Cox",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -52.11848965871899
+      },
+      "6": {
+        "dem_votes": 147560,
+        "rep_votes": 148340,
+        "other_votes": 12362,
+        "total_votes": 308262,
+        "dem_candidate": "Wes Moore",
+        "rep_candidate": "Dan Cox",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 0.25303151215524455
+      },
+      "7": {
+        "dem_votes": 175308,
+        "rep_votes": 37018,
+        "other_votes": 14231,
+        "total_votes": 226557,
+        "dem_candidate": "Wes Moore",
+        "rep_candidate": "Dan Cox",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -61.039826621997996
+      },
+      "8": {
+        "dem_votes": 226619,
+        "rep_votes": 46751,
+        "other_votes": 9320,
+        "total_votes": 282690,
+        "dem_candidate": "Wes Moore",
+        "rep_candidate": "Dan Cox",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -63.6272949166932
+      }
+    }
+  }
+}

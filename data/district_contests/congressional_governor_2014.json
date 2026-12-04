@@ -28,93 +28,93 @@
   },
   "general": {
     "results": {
-      "6": {
-        "total_votes": 196557,
-        "dem_votes": 69766,
-        "rep_votes": 122947,
-        "other_votes": 3844,
-        "dem_candidate": "Anthony G. Brown",
-        "rep_candidate": "Larry Hogan",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 27.056273752651904
-      },
-      "3": {
-        "total_votes": 246361,
-        "dem_votes": 91626,
-        "rep_votes": 150404,
-        "other_votes": 4331,
-        "dem_candidate": "Anthony G. Brown",
-        "rep_candidate": "Larry Hogan",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 23.85848409447924
-      },
-      "5": {
-        "total_votes": 227599,
-        "dem_votes": 114026,
-        "rep_votes": 110346,
-        "other_votes": 3227,
-        "dem_candidate": "Anthony G. Brown",
-        "rep_candidate": "Larry Hogan",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -1.6168788087821124
-      },
-      "7": {
-        "total_votes": 186090,
-        "dem_votes": 125493,
-        "rep_votes": 56035,
-        "other_votes": 4562,
-        "dem_candidate": "Anthony G. Brown",
-        "rep_candidate": "Larry Hogan",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -37.32495029286904
-      },
-      "2": {
-        "total_votes": 255241,
-        "dem_votes": 89502,
-        "rep_votes": 160661,
-        "other_votes": 5078,
-        "dem_candidate": "Anthony G. Brown",
-        "rep_candidate": "Larry Hogan",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 27.879141673947366
-      },
       "1": {
-        "total_votes": 252937,
         "dem_votes": 61013,
         "rep_votes": 187701,
         "other_votes": 4223,
+        "total_votes": 252937,
         "dem_candidate": "Anthony G. Brown",
         "rep_candidate": "Larry Hogan",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 50.08678050265482
       },
-      "8": {
-        "total_votes": 209942,
-        "dem_votes": 132701,
-        "rep_votes": 74356,
-        "other_votes": 2885,
+      "2": {
+        "dem_votes": 89502,
+        "rep_votes": 160661,
+        "other_votes": 5078,
+        "total_votes": 255241,
         "dem_candidate": "Anthony G. Brown",
         "rep_candidate": "Larry Hogan",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -27.791008945327754
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 27.879141673947366
+      },
+      "3": {
+        "dem_votes": 91626,
+        "rep_votes": 150404,
+        "other_votes": 4331,
+        "total_votes": 246361,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "Larry Hogan",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 23.85848409447924
       },
       "4": {
-        "total_votes": 158450,
         "dem_votes": 135046,
         "rep_votes": 21950,
         "other_votes": 1454,
+        "total_votes": 158450,
         "dem_candidate": "Anthony G. Brown",
         "rep_candidate": "Larry Hogan",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -71.3764594509309
+      },
+      "5": {
+        "dem_votes": 114026,
+        "rep_votes": 110346,
+        "other_votes": 3227,
+        "total_votes": 227599,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "Larry Hogan",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -1.6168788087821124
+      },
+      "6": {
+        "dem_votes": 69766,
+        "rep_votes": 122947,
+        "other_votes": 3844,
+        "total_votes": 196557,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "Larry Hogan",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 27.056273752651904
+      },
+      "7": {
+        "dem_votes": 125493,
+        "rep_votes": 56035,
+        "other_votes": 4562,
+        "total_votes": 186090,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "Larry Hogan",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -37.32495029286904
+      },
+      "8": {
+        "dem_votes": 132701,
+        "rep_votes": 74356,
+        "other_votes": 2885,
+        "total_votes": 209942,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "Larry Hogan",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -27.791008945327754
       }
     }
   }

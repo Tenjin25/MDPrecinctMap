@@ -28,11 +28,66 @@
   },
   "general": {
     "results": {
+      "1": {
+        "dem_votes": 148234,
+        "rep_votes": 210547,
+        "other_votes": 8323,
+        "total_votes": 367104,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 16.974208943514643
+      },
+      "2": {
+        "dem_votes": 203151,
+        "rep_votes": 128163,
+        "other_votes": 8274,
+        "total_votes": 339588,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -22.082052369341675
+      },
+      "3": {
+        "dem_votes": 188881,
+        "rep_votes": 159664,
+        "other_votes": 8936,
+        "total_votes": 357481,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -8.173021782975878
+      },
+      "4": {
+        "dem_votes": 234005,
+        "rep_votes": 37448,
+        "other_votes": 4598,
+        "total_votes": 276051,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -71.20314724453091
+      },
+      "5": {
+        "dem_votes": 262183,
+        "rep_votes": 83336,
+        "other_votes": 4610,
+        "total_votes": 350129,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -51.08031611206155
+      },
       "6": {
-        "total_votes": 348268,
         "dem_votes": 141513,
         "rep_votes": 197183,
         "other_votes": 9572,
+        "total_votes": 348268,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "Mitt Romney",
         "winner": "Republican",
@@ -40,81 +95,26 @@
         "margin_pct": 15.98481629090241
       },
       "7": {
-        "total_votes": 324567,
         "dem_votes": 257724,
         "rep_votes": 60399,
         "other_votes": 6444,
+        "total_votes": 324567,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "Mitt Romney",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -60.79638410559299
       },
-      "3": {
-        "total_votes": 357481,
-        "dem_votes": 188881,
-        "rep_votes": 159664,
-        "other_votes": 8936,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "Mitt Romney",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -8.173021782975878
-      },
-      "2": {
-        "total_votes": 339588,
-        "dem_votes": 203151,
-        "rep_votes": 128163,
-        "other_votes": 8274,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "Mitt Romney",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -22.082052369341675
-      },
-      "1": {
-        "total_votes": 367104,
-        "dem_votes": 148234,
-        "rep_votes": 210547,
-        "other_votes": 8323,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "Mitt Romney",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 16.974208943514643
-      },
-      "5": {
-        "total_votes": 350129,
-        "dem_votes": 262183,
-        "rep_votes": 83336,
-        "other_votes": 4610,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "Mitt Romney",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -51.08031611206155
-      },
       "8": {
-        "total_votes": 344141,
         "dem_votes": 242173,
         "rep_votes": 95149,
         "other_votes": 6819,
+        "total_votes": 344141,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "Mitt Romney",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -42.72202382163125
-      },
-      "4": {
-        "total_votes": 276051,
-        "dem_votes": 234005,
-        "rep_votes": 37448,
-        "other_votes": 4598,
-        "dem_candidate": "Barack Obama",
-        "rep_candidate": "Mitt Romney",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -71.20314724453091
       }
     }
   }

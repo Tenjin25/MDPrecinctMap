@@ -28,11 +28,66 @@
   },
   "general": {
     "results": {
+      "1": {
+        "dem_votes": 108232,
+        "rep_votes": 150631,
+        "other_votes": 8587,
+        "total_votes": 267450,
+        "dem_candidate": "Al Gore",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 15.853056646102075
+      },
+      "2": {
+        "dem_votes": 148623,
+        "rep_votes": 112175,
+        "other_votes": 8906,
+        "total_votes": 269704,
+        "dem_candidate": "Al Gore",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -13.514074689288998
+      },
+      "3": {
+        "dem_votes": 127875,
+        "rep_votes": 134262,
+        "other_votes": 9651,
+        "total_votes": 271788,
+        "dem_candidate": "Al Gore",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 2.349993377191046
+      },
+      "4": {
+        "dem_votes": 157826,
+        "rep_votes": 47974,
+        "other_votes": 7773,
+        "total_votes": 213573,
+        "dem_candidate": "Al Gore",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -51.435340609533974
+      },
+      "5": {
+        "dem_votes": 151899,
+        "rep_votes": 68715,
+        "other_votes": 3783,
+        "total_votes": 224397,
+        "dem_candidate": "Al Gore",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -37.07001430500408
+      },
       "6": {
-        "total_votes": 256667,
         "dem_votes": 96738,
         "rep_votes": 152022,
         "other_votes": 7907,
+        "total_votes": 256667,
         "dem_candidate": "Al Gore",
         "rep_candidate": "George W. Bush",
         "winner": "Republican",
@@ -40,81 +95,26 @@
         "margin_pct": 21.53919280624311
       },
       "7": {
-        "total_votes": 244231,
         "dem_votes": 184040,
         "rep_votes": 52262,
         "other_votes": 7929,
+        "total_votes": 244231,
         "dem_candidate": "Al Gore",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -53.95629547436648
       },
-      "3": {
-        "total_votes": 271788,
-        "dem_votes": 127875,
-        "rep_votes": 134262,
-        "other_votes": 9651,
-        "dem_candidate": "Al Gore",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 2.349993377191046
-      },
-      "2": {
-        "total_votes": 269704,
-        "dem_votes": 148623,
-        "rep_votes": 112175,
-        "other_votes": 8906,
-        "dem_candidate": "Al Gore",
-        "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -13.514074689288998
-      },
-      "1": {
-        "total_votes": 267450,
-        "dem_votes": 108232,
-        "rep_votes": 150631,
-        "other_votes": 8587,
-        "dem_candidate": "Al Gore",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 15.853056646102075
-      },
-      "5": {
-        "total_votes": 224397,
-        "dem_votes": 151899,
-        "rep_votes": 68715,
-        "other_votes": 3783,
-        "dem_candidate": "Al Gore",
-        "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -37.07001430500408
-      },
       "8": {
-        "total_votes": 298945,
         "dem_votes": 184419,
         "rep_votes": 103780,
         "other_votes": 10746,
+        "total_votes": 298945,
         "dem_candidate": "Al Gore",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -26.974527086922347
-      },
-      "4": {
-        "total_votes": 213573,
-        "dem_votes": 157826,
-        "rep_votes": 47974,
-        "other_votes": 7773,
-        "dem_candidate": "Al Gore",
-        "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -51.435340609533974
       }
     }
   }

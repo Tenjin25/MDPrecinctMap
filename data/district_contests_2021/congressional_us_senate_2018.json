@@ -79,10 +79,10 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 312101,
         "dem_votes": 132755,
         "rep_votes": 161143,
         "other_votes": 18203,
+        "total_votes": 312101,
         "dem_candidate": "Ben Cardin",
         "rep_candidate": "Tony Campbell",
         "winner": "Republican",
@@ -90,10 +90,10 @@
         "margin_pct": 9.095773483583839
       },
       "2": {
-        "total_votes": 287889,
         "dem_votes": 182261,
         "rep_votes": 87528,
         "other_votes": 18100,
+        "total_votes": 287889,
         "dem_candidate": "Ben Cardin",
         "rep_candidate": "Tony Campbell",
         "winner": "Democratic",
@@ -101,10 +101,10 @@
         "margin_pct": -32.90608533149929
       },
       "3": {
-        "total_votes": 324383,
         "dem_votes": 192450,
         "rep_votes": 113223,
         "other_votes": 18710,
+        "total_votes": 324383,
         "dem_candidate": "Ben Cardin",
         "rep_candidate": "Tony Campbell",
         "winner": "Democratic",
@@ -112,10 +112,10 @@
         "margin_pct": -24.423906308283726
       },
       "4": {
-        "total_votes": 241670,
         "dem_votes": 210858,
         "rep_votes": 23951,
         "other_votes": 6861,
+        "total_votes": 241670,
         "dem_candidate": "Ben Cardin",
         "rep_candidate": "Tony Campbell",
         "winner": "Democratic",
@@ -123,10 +123,10 @@
         "margin_pct": -77.3397608308851
       },
       "5": {
-        "total_votes": 288592,
         "dem_votes": 216365,
         "rep_votes": 64196,
         "other_votes": 8031,
+        "total_votes": 288592,
         "dem_candidate": "Ben Cardin",
         "rep_candidate": "Tony Campbell",
         "winner": "Democratic",
@@ -134,10 +134,10 @@
         "margin_pct": -52.72807285025226
       },
       "6": {
-        "total_votes": 298534,
         "dem_votes": 132927,
         "rep_votes": 149886,
         "other_votes": 15721,
+        "total_votes": 298534,
         "dem_candidate": "Ben Cardin",
         "rep_candidate": "Tony Campbell",
         "winner": "Republican",
@@ -145,10 +145,10 @@
         "margin_pct": 5.680759980437739
       },
       "7": {
-        "total_votes": 243791,
         "dem_votes": 192577,
         "rep_votes": 39535,
         "other_votes": 11679,
+        "total_votes": 243791,
         "dem_candidate": "Ben Cardin",
         "rep_candidate": "Tony Campbell",
         "winner": "Democratic",
@@ -156,10 +156,10 @@
         "margin_pct": -62.77590230976533
       },
       "8": {
-        "total_votes": 302929,
         "dem_votes": 231785,
         "rep_votes": 57555,
         "other_votes": 13589,
+        "total_votes": 302929,
         "dem_candidate": "Ben Cardin",
         "rep_candidate": "Tony Campbell",
         "winner": "Democratic",

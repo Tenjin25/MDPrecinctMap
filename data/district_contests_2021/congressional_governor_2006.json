@@ -28,11 +28,66 @@
   },
   "general": {
     "results": {
+      "1": {
+        "dem_votes": 93997,
+        "rep_votes": 167158,
+        "other_votes": 2709,
+        "total_votes": 263864,
+        "dem_candidate": "Martin O'Malley",
+        "rep_candidate": "Robert L. Ehrlich, Jr.",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 27.726783494527485
+      },
+      "2": {
+        "dem_votes": 125449,
+        "rep_votes": 121849,
+        "other_votes": 3030,
+        "total_votes": 250328,
+        "dem_candidate": "Martin O'Malley",
+        "rep_candidate": "Robert L. Ehrlich, Jr.",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -1.4381131954875204
+      },
+      "3": {
+        "dem_votes": 113925,
+        "rep_votes": 137970,
+        "other_votes": 2653,
+        "total_votes": 254548,
+        "dem_candidate": "Martin O'Malley",
+        "rep_candidate": "Robert L. Ehrlich, Jr.",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 9.446155538444616
+      },
+      "4": {
+        "dem_votes": 123286,
+        "rep_votes": 41382,
+        "other_votes": 1653,
+        "total_votes": 166321,
+        "dem_candidate": "Martin O'Malley",
+        "rep_candidate": "Robert L. Ehrlich, Jr.",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -49.244533161777525
+      },
+      "5": {
+        "dem_votes": 124001,
+        "rep_votes": 66681,
+        "other_votes": 1703,
+        "total_votes": 192385,
+        "dem_candidate": "Martin O'Malley",
+        "rep_candidate": "Robert L. Ehrlich, Jr.",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -29.794422642097878
+      },
       "6": {
-        "total_votes": 229414,
         "dem_votes": 83895,
         "rep_votes": 142799,
         "other_votes": 2720,
+        "total_votes": 229414,
         "dem_candidate": "Martin O'Malley",
         "rep_candidate": "Robert L. Ehrlich, Jr.",
         "winner": "Republican",
@@ -40,81 +95,26 @@
         "margin_pct": 25.675852389130565
       },
       "7": {
-        "total_votes": 200656,
         "dem_votes": 136505,
         "rep_votes": 60288,
         "other_votes": 3863,
+        "total_votes": 200656,
         "dem_candidate": "Martin O'Malley",
         "rep_candidate": "Robert L. Ehrlich, Jr.",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -37.983912766127105
       },
-      "3": {
-        "total_votes": 254548,
-        "dem_votes": 113925,
-        "rep_votes": 137970,
-        "other_votes": 2653,
-        "dem_candidate": "Martin O'Malley",
-        "rep_candidate": "Robert L. Ehrlich, Jr.",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 9.446155538444616
-      },
-      "2": {
-        "total_votes": 250328,
-        "dem_votes": 125449,
-        "rep_votes": 121849,
-        "other_votes": 3030,
-        "dem_candidate": "Martin O'Malley",
-        "rep_candidate": "Robert L. Ehrlich, Jr.",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -1.4381131954875204
-      },
-      "1": {
-        "total_votes": 263864,
-        "dem_votes": 93997,
-        "rep_votes": 167158,
-        "other_votes": 2709,
-        "dem_candidate": "Martin O'Malley",
-        "rep_candidate": "Robert L. Ehrlich, Jr.",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 27.726783494527485
-      },
-      "5": {
-        "total_votes": 192385,
-        "dem_votes": 124001,
-        "rep_votes": 66681,
-        "other_votes": 1703,
-        "dem_candidate": "Martin O'Malley",
-        "rep_candidate": "Robert L. Ehrlich, Jr.",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -29.794422642097878
-      },
       "8": {
-        "total_votes": 231061,
         "dem_votes": 141367,
         "rep_votes": 87745,
         "other_votes": 1949,
+        "total_votes": 231061,
         "dem_candidate": "Martin O'Malley",
         "rep_candidate": "Robert L. Ehrlich, Jr.",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -23.206858794863695
-      },
-      "4": {
-        "total_votes": 166321,
-        "dem_votes": 123286,
-        "rep_votes": 41382,
-        "other_votes": 1653,
-        "dem_candidate": "Martin O'Malley",
-        "rep_candidate": "Robert L. Ehrlich, Jr.",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -49.244533161777525
       }
     }
   }

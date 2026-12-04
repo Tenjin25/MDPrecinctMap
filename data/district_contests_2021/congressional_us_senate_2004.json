@@ -28,11 +28,66 @@
   },
   "general": {
     "results": {
+      "1": {
+        "dem_votes": 159815,
+        "rep_votes": 158157,
+        "other_votes": 3818,
+        "total_votes": 321790,
+        "dem_candidate": "Barbara A. Mikulski",
+        "rep_candidate": "E. J. Pipkin",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -0.5152428602504739
+      },
+      "2": {
+        "dem_votes": 200347,
+        "rep_votes": 104209,
+        "other_votes": 4682,
+        "total_votes": 309238,
+        "dem_candidate": "Barbara A. Mikulski",
+        "rep_candidate": "E. J. Pipkin",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -31.08867603593349
+      },
+      "3": {
+        "dem_votes": 181936,
+        "rep_votes": 128814,
+        "other_votes": 4906,
+        "total_votes": 315656,
+        "dem_candidate": "Barbara A. Mikulski",
+        "rep_candidate": "E. J. Pipkin",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -16.829079757710925
+      },
+      "4": {
+        "dem_votes": 193130,
+        "rep_votes": 38137,
+        "other_votes": 4213,
+        "total_votes": 235480,
+        "dem_candidate": "Barbara A. Mikulski",
+        "rep_candidate": "E. J. Pipkin",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -65.82002717852896
+      },
+      "5": {
+        "dem_votes": 199416,
+        "rep_votes": 69389,
+        "other_votes": 3914,
+        "total_votes": 272719,
+        "dem_candidate": "Barbara A. Mikulski",
+        "rep_candidate": "E. J. Pipkin",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -47.67801289972463
+      },
       "6": {
-        "total_votes": 303454,
         "dem_votes": 145393,
         "rep_votes": 153617,
         "other_votes": 4444,
+        "total_votes": 303454,
         "dem_candidate": "Barbara A. Mikulski",
         "rep_candidate": "E. J. Pipkin",
         "winner": "Republican",
@@ -40,81 +95,26 @@
         "margin_pct": 2.710130695261885
       },
       "7": {
-        "total_votes": 261103,
         "dem_votes": 208139,
         "rep_votes": 48245,
         "other_votes": 4719,
+        "total_votes": 261103,
         "dem_candidate": "Barbara A. Mikulski",
         "rep_candidate": "E. J. Pipkin",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -61.237902283773074
       },
-      "3": {
-        "total_votes": 315656,
-        "dem_votes": 181936,
-        "rep_votes": 128814,
-        "other_votes": 4906,
-        "dem_candidate": "Barbara A. Mikulski",
-        "rep_candidate": "E. J. Pipkin",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -16.829079757710925
-      },
-      "2": {
-        "total_votes": 309238,
-        "dem_votes": 200347,
-        "rep_votes": 104209,
-        "other_votes": 4682,
-        "dem_candidate": "Barbara A. Mikulski",
-        "rep_candidate": "E. J. Pipkin",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -31.08867603593349
-      },
-      "1": {
-        "total_votes": 321790,
-        "dem_votes": 159815,
-        "rep_votes": 158157,
-        "other_votes": 3818,
-        "dem_candidate": "Barbara A. Mikulski",
-        "rep_candidate": "E. J. Pipkin",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -0.5152428602504739
-      },
-      "5": {
-        "total_votes": 272719,
-        "dem_votes": 199416,
-        "rep_votes": 69389,
-        "other_votes": 3914,
-        "dem_candidate": "Barbara A. Mikulski",
-        "rep_candidate": "E. J. Pipkin",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -47.67801289972463
-      },
       "8": {
-        "total_votes": 303743,
         "dem_votes": 216515,
         "rep_votes": 82643,
         "other_votes": 4585,
+        "total_votes": 303743,
         "dem_candidate": "Barbara A. Mikulski",
         "rep_candidate": "E. J. Pipkin",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -44.07410211922579
-      },
-      "4": {
-        "total_votes": 235480,
-        "dem_votes": 193130,
-        "rep_votes": 38137,
-        "other_votes": 4213,
-        "dem_candidate": "Barbara A. Mikulski",
-        "rep_candidate": "E. J. Pipkin",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -65.82002717852896
       }
     }
   }

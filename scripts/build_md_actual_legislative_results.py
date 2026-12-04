@@ -47,7 +47,7 @@ def candidate_label(candidate_totals: dict[str, int]) -> str:
 
 
 def build_slice(year: int, date: str, scope: str, contest_type: str, office: str):
-    geography = "county" if year == 2026 else "precinct"
+    geography = "precinct"
     source = DATA / "openelections" / "md_sbe" / f"{date}__md__general__{geography}.csv"
     totals = defaultdict(lambda: {"dem": 0, "rep": 0, "other": 0})
     candidates = defaultdict(lambda: {"dem": defaultdict(int), "rep": defaultdict(int), "other": defaultdict(int)})
@@ -70,10 +70,10 @@ def build_slice(year: int, date: str, scope: str, contest_type: str, office: str
         dem, rep, other = values["dem"], values["rep"], values["other"]
         total = dem + rep + other
         results[district] = {
-            "total_votes": total,
             "dem_votes": dem,
             "rep_votes": rep,
             "other_votes": other,
+            "total_votes": total,
             "dem_candidate": candidate_label(candidates[district]["dem"]),
             "rep_candidate": candidate_label(candidates[district]["rep"]),
             "winner": "Democratic" if dem > rep else ("Republican" if rep > dem else "Tie"),
@@ -91,8 +91,8 @@ def build_slice(year: int, date: str, scope: str, contest_type: str, office: str
             "source": "direct_maryland_sbe_reported_district_returns",
             "generated_at_utc": datetime.now(timezone.utc).isoformat(),
             "match_coverage_pct": 100.0,
-            "preliminary": year == 2026,
-            "missing_vote_modes": ["Provisional"] if year == 2026 else [],
+            "preliminary": False,
+            "missing_vote_modes": [],
             "input_file": f"data/openelections/md_sbe/{source.name}",
             "office": office,
             "input_geography": geography,
@@ -123,7 +123,7 @@ def build_slice(year: int, date: str, scope: str, contest_type: str, office: str
         ),
         "match_coverage_pct": 100.0,
         "direct_reported_district_results": True,
-        "preliminary": year == 2026,
+        "preliminary": False,
     }
     print(f"wrote data/district_contests/{filename} ({len(results)} districts)")
     return entry

@@ -323,7 +323,8 @@ def canvass_columns(row: dict[str, str]) -> list[tuple[str, str]]:
 
 
 def select_links(year: int) -> tuple[list[str], list[str], str]:
-    base = BASE.format(year=year)
+    base = ("https://elections.maryland.gov/elections/2026/election_data/"
+            if year == 2026 else BASE.format(year=year))
     parser = LinkParser()
     parser.feed(decode(fetch(urllib.parse.urljoin(base, "index.html"))))
     links = [urllib.parse.urljoin(base, href) for href in parser.links if href.lower().endswith(".csv")]
@@ -389,19 +390,20 @@ def write_csv(path: Path, rows: list[dict[str, str]]) -> None:
 
 
 def convert_year(year: int, output_dir: Path) -> dict[str, object]:
-    if year == 2026:
-        try:
-            precinct_urls, county_urls, coverage = select_links(year)
-        except RuntimeError:
-            return convert_live_2026(output_dir)
-    else:
-        precinct_urls, county_urls, coverage = select_links(year)
+    precinct_urls, county_urls, coverage = select_links(year)
     rows: list[dict[str, str]] = []
+    district_map: dict[tuple[str, str], tuple[str, str]] = {}
     for url in precinct_urls:
         for source in csv_rows(url):
             row = normalized_row(source, precinct_name(source), precinct_votes(source))
             if row["county"] and row["precinct"] and row["office"] and row["candidate"]:
                 rows.append(row)
+                if year == 2026:
+                    key = (row["county"], row["precinct"])
+                    districts = (first(source, "Congressional"), first(source, "Legislative"))
+                    if not all(districts) or (key in district_map and district_map[key] != districts):
+                        raise RuntimeError(f"Conflicting or missing 2026 district assignment: {key}")
+                    district_map[key] = districts
 
     # Before 2020, SBE precinct files are Election Day only. Preserve the
     # countywide canvass modes under explicit pseudo-precinct labels.
@@ -416,6 +418,12 @@ def convert_year(year: int, output_dir: Path) -> dict[str, object]:
                     rows.append(normalized_row(source, label, votes))
 
     precinct_rows = merge_rows(rows)
+    if year == 2026:
+        precinct_keys = {(row["county"], row["precinct"]) for row in precinct_rows}
+        if len({county for county, _precinct in precinct_keys}) != 24 or any(
+            not re.fullmatch(r"\d{3}-\d{3}", precinct) for _county, precinct in precinct_keys
+        ):
+            raise RuntimeError("2026 SBE file lacks complete geographic precinct coverage")
     county_seed = []
     for row in precinct_rows:
         item = row.copy()
@@ -428,6 +436,13 @@ def convert_year(year: int, output_dir: Path) -> dict[str, object]:
     county_path = output_dir / f"{date}__md__general__county.csv"
     write_csv(precinct_path, precinct_rows)
     write_csv(county_path, county_rows)
+    if year == 2026:
+        district_path = output_dir / f"{date}__md__general__precinct_districts.csv"
+        with district_path.open("w", encoding="utf-8", newline="") as handle:
+            writer = csv.writer(handle, lineterminator="\n")
+            writer.writerow(("county", "precinct", "congressional", "legislative"))
+            for (county, precinct), districts in sorted(district_map.items()):
+                writer.writerow((county, precinct, *districts))
     return {
         "year": year,
         "date": date,
@@ -438,6 +453,7 @@ def convert_year(year: int, output_dir: Path) -> dict[str, object]:
         "precinct_file": precinct_path.name,
         "county_file": county_path.name,
         "source_urls": precinct_urls + county_urls,
+        **({"precinct_district_file": district_path.name} if year == 2026 else {}),
     }
 
 

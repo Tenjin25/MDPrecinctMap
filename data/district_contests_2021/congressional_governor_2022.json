@@ -29,33 +29,33 @@
   },
   "general": {
     "results": {
-      "6": {
-        "total_votes": 289509,
-        "dem_votes": 131816,
-        "rep_votes": 147398,
-        "other_votes": 10295,
+      "1": {
+        "dem_votes": 125278,
+        "rep_votes": 158898,
+        "other_votes": 11056,
+        "total_votes": 295232,
         "dem_candidate": "Wes Moore",
         "rep_candidate": "Dan Cox",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 5.382216096908905
+        "margin_pct": 11.387654454801648
       },
-      "7": {
-        "total_votes": 191549,
-        "dem_votes": 152758,
-        "rep_votes": 31980,
-        "other_votes": 6811,
+      "2": {
+        "dem_votes": 157789,
+        "rep_votes": 72844,
+        "other_votes": 9066,
+        "total_votes": 239699,
         "dem_candidate": "Wes Moore",
         "rep_candidate": "Dan Cox",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -63.053317949976254
+        "margin_pct": -35.43819540340177
       },
       "3": {
-        "total_votes": 308395,
         "dem_votes": 193354,
         "rep_votes": 103630,
         "other_votes": 11411,
+        "total_votes": 308395,
         "dem_candidate": "Wes Moore",
         "rep_candidate": "Dan Cox",
         "winner": "Democratic",
@@ -63,10 +63,10 @@
         "margin_pct": -29.093856904294817
       },
       "4": {
-        "total_votes": 189068,
         "dem_votes": 163661,
         "rep_votes": 20241,
         "other_votes": 5166,
+        "total_votes": 189068,
         "dem_candidate": "Wes Moore",
         "rep_candidate": "Dan Cox",
         "winner": "Democratic",
@@ -74,43 +74,43 @@
         "margin_pct": -75.85630566780206
       },
       "5": {
-        "total_votes": 237726,
         "dem_votes": 171020,
         "rep_votes": 60402,
         "other_votes": 6304,
+        "total_votes": 237726,
         "dem_candidate": "Wes Moore",
         "rep_candidate": "Dan Cox",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -46.5317213935371
       },
-      "2": {
-        "total_votes": 239699,
-        "dem_votes": 157789,
-        "rep_votes": 72844,
-        "other_votes": 9066,
-        "dem_candidate": "Wes Moore",
-        "rep_candidate": "Dan Cox",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -35.43819540340177
-      },
-      "1": {
-        "total_votes": 295232,
-        "dem_votes": 125278,
-        "rep_votes": 158898,
-        "other_votes": 11056,
+      "6": {
+        "dem_votes": 131816,
+        "rep_votes": 147398,
+        "other_votes": 10295,
+        "total_votes": 289509,
         "dem_candidate": "Wes Moore",
         "rep_candidate": "Dan Cox",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 11.387654454801648
+        "margin_pct": 5.382216096908905
+      },
+      "7": {
+        "dem_votes": 152758,
+        "rep_votes": 31980,
+        "other_votes": 6811,
+        "total_votes": 191549,
+        "dem_candidate": "Wes Moore",
+        "rep_candidate": "Dan Cox",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -63.053317949976254
       },
       "8": {
-        "total_votes": 254045,
         "dem_votes": 198268,
         "rep_votes": 48607,
         "other_votes": 7170,
+        "total_votes": 254045,
         "dem_candidate": "Wes Moore",
         "rep_candidate": "Dan Cox",
         "winner": "Democratic",

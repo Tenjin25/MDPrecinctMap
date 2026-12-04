@@ -79,10 +79,10 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 412874,
         "dem_votes": 171268,
         "rep_votes": 230930,
         "other_votes": 10676,
+        "total_votes": 412874,
         "dem_candidate": "Joe Biden",
         "rep_candidate": "Donald J. Trump",
         "winner": "Republican",
@@ -90,10 +90,10 @@
         "margin_pct": 14.450413443326534
       },
       "2": {
-        "total_votes": 394186,
         "dem_votes": 232384,
         "rep_votes": 150927,
         "other_votes": 10875,
+        "total_votes": 394186,
         "dem_candidate": "Joe Biden",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -101,10 +101,10 @@
         "margin_pct": -20.664610107918595
       },
       "3": {
-        "total_votes": 417747,
         "dem_votes": 255665,
         "rep_votes": 149851,
         "other_votes": 12231,
+        "total_votes": 417747,
         "dem_candidate": "Joe Biden",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -112,10 +112,10 @@
         "margin_pct": -25.329685192233576
       },
       "4": {
-        "total_votes": 304387,
         "dem_votes": 271595,
         "rep_votes": 26247,
         "other_votes": 6545,
+        "total_votes": 304387,
         "dem_candidate": "Joe Biden",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -123,10 +123,10 @@
         "margin_pct": -80.60396797497921
       },
       "5": {
-        "total_votes": 418682,
         "dem_votes": 280477,
         "rep_votes": 128737,
         "other_votes": 9468,
+        "total_votes": 418682,
         "dem_candidate": "Joe Biden",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -134,10 +134,10 @@
         "margin_pct": -36.24230322774803
       },
       "6": {
-        "total_votes": 373926,
         "dem_votes": 200378,
         "rep_votes": 163849,
         "other_votes": 9699,
+        "total_votes": 373926,
         "dem_candidate": "Joe Biden",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -145,10 +145,10 @@
         "margin_pct": -9.769045212154277
       },
       "7": {
-        "total_votes": 312619,
         "dem_votes": 251751,
         "rep_votes": 54327,
         "other_votes": 6541,
+        "total_votes": 312619,
         "dem_candidate": "Joe Biden",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -156,10 +156,10 @@
         "margin_pct": -63.15163185858825
       },
       "8": {
-        "total_votes": 402610,
         "dem_votes": 321505,
         "rep_votes": 71546,
         "other_votes": 9559,
+        "total_votes": 402610,
         "dem_candidate": "Joe Biden",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",

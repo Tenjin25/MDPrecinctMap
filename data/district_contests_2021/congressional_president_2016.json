@@ -79,10 +79,10 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 380942,
         "dem_votes": 136418,
         "rep_votes": 222084,
         "other_votes": 22440,
+        "total_votes": 380942,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
         "winner": "Republican",
@@ -90,10 +90,10 @@
         "margin_pct": 22.487937796304948
       },
       "2": {
-        "total_votes": 344949,
         "dem_votes": 201196,
         "rep_votes": 124063,
         "other_votes": 19690,
+        "total_votes": 344949,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -101,10 +101,10 @@
         "margin_pct": -22.36069679865719
       },
       "3": {
-        "total_votes": 371791,
         "dem_votes": 202464,
         "rep_votes": 141775,
         "other_votes": 27552,
+        "total_votes": 371791,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -112,10 +112,10 @@
         "margin_pct": -16.323418264562616
       },
       "4": {
-        "total_votes": 296199,
         "dem_votes": 251190,
         "rep_votes": 32048,
         "other_votes": 12961,
+        "total_votes": 296199,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -123,10 +123,10 @@
         "margin_pct": -73.98471973234211
       },
       "5": {
-        "total_votes": 344988,
         "dem_votes": 243601,
         "rep_votes": 87173,
         "other_votes": 14214,
+        "total_votes": 344988,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -134,10 +134,10 @@
         "margin_pct": -45.34302642410751
       },
       "6": {
-        "total_votes": 366162,
         "dem_votes": 137063,
         "rep_votes": 203859,
         "other_votes": 25240,
+        "total_votes": 366162,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
         "winner": "Republican",
@@ -145,10 +145,10 @@
         "margin_pct": 18.2421988081778
       },
       "7": {
-        "total_votes": 315089,
         "dem_votes": 237739,
         "rep_votes": 61264,
         "other_votes": 16086,
+        "total_votes": 315089,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -156,10 +156,10 @@
         "margin_pct": -56.007985045495076
       },
       "8": {
-        "total_votes": 361326,
         "dem_votes": 268335,
         "rep_votes": 71162,
         "other_votes": 21829,
+        "total_votes": 361326,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",

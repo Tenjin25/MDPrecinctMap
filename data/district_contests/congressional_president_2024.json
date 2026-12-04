@@ -79,10 +79,10 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 427050,
         "dem_votes": 171557,
         "rep_votes": 243369,
         "other_votes": 12124,
+        "total_votes": 427050,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
         "winner": "Republican",
@@ -90,10 +90,10 @@
         "margin_pct": 16.815829528158297
       },
       "2": {
-        "total_votes": 395332,
         "dem_votes": 227259,
         "rep_votes": 154863,
         "other_votes": 13210,
+        "total_votes": 395332,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -101,10 +101,10 @@
         "margin_pct": -18.312709317738
       },
       "3": {
-        "total_votes": 416995,
         "dem_votes": 249544,
         "rep_votes": 151392,
         "other_votes": 16059,
+        "total_votes": 416995,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -112,10 +112,10 @@
         "margin_pct": -23.537932109497717
       },
       "4": {
-        "total_votes": 283401,
         "dem_votes": 240882,
         "rep_votes": 33371,
         "other_votes": 9148,
+        "total_votes": 283401,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -123,10 +123,10 @@
         "margin_pct": -73.22168940829425
       },
       "5": {
-        "total_votes": 431464,
         "dem_votes": 280941,
         "rep_votes": 138235,
         "other_votes": 12288,
+        "total_votes": 431464,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -134,10 +134,10 @@
         "margin_pct": -33.07483358982441
       },
       "6": {
-        "total_votes": 390360,
         "dem_votes": 200054,
         "rep_votes": 177676,
         "other_votes": 12630,
+        "total_votes": 390360,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -145,10 +145,10 @@
         "margin_pct": -5.7326570345322265
       },
       "7": {
-        "total_votes": 303972,
         "dem_votes": 236127,
         "rep_votes": 58131,
         "other_votes": 9714,
+        "total_votes": 303972,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",
@@ -156,10 +156,10 @@
         "margin_pct": -58.5567091705815
       },
       "8": {
-        "total_votes": 389760,
         "dem_votes": 296240,
         "rep_votes": 78618,
         "other_votes": 14902,
+        "total_votes": 389760,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
         "winner": "Democratic",

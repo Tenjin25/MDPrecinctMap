@@ -5,108 +5,106 @@
     "year": 2026,
     "district_lines_year": 2022,
     "source": "direct_maryland_sbe_reported_district_returns",
-    "generated_at_utc": "2026-11-07T21:58:31.424064+00:00",
+    "generated_at_utc": "2026-12-04T05:35:50.433870+00:00",
     "match_coverage_pct": 100.0,
-    "preliminary": true,
-    "missing_vote_modes": [
-      "Provisional"
-    ],
-    "input_file": "data/openelections/md_sbe/20261103__md__general__county.csv",
+    "preliminary": false,
+    "missing_vote_modes": [],
+    "input_file": "data/openelections/md_sbe/20261103__md__general__precinct.csv",
     "office": "U.S. House",
-    "input_geography": "county",
-    "source_rows": 127,
+    "input_geography": "precinct",
+    "source_rows": 7337,
     "allocation_method": "reported_sbe_district_no_geographic_reallocation",
     "multi_member_note": null
   },
   "general": {
     "results": {
       "1": {
-        "total_votes": 298422,
-        "dem_votes": 138636,
-        "rep_votes": 159275,
-        "other_votes": 511,
+        "dem_votes": 151285,
+        "rep_votes": 165256,
+        "other_votes": 542,
+        "total_votes": 317083,
         "dem_candidate": "Dan Schwartz",
         "rep_candidate": "Andy Harris",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 6.9160450637017385
+        "margin_pct": 4.406101872380417
       },
       "2": {
-        "total_votes": 254533,
-        "dem_votes": 159591,
-        "rep_votes": 94442,
-        "other_votes": 500,
+        "dem_votes": 189855,
+        "rep_votes": 101464,
+        "other_votes": 601,
+        "total_votes": 291920,
         "dem_candidate": "John \"Johnny O\" Olszewski, Jr.",
         "rep_candidate": "Dave Wallace",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -25.595502351365052
+        "margin_pct": -30.27918607837764
       },
       "3": {
-        "total_votes": 290104,
-        "dem_votes": 193904,
-        "rep_votes": 95411,
-        "other_votes": 789,
+        "dem_votes": 212087,
+        "rep_votes": 100120,
+        "other_votes": 860,
+        "total_votes": 313067,
         "dem_candidate": "Sarah Elfreth",
-        "rep_candidate": "Berney Flowers",
+        "rep_candidate": "Berney Flowers / Robert L. Coffman",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -33.95092794308248
+        "margin_pct": -35.76454880265247
       },
       "4": {
-        "total_votes": 175028,
-        "dem_votes": 156023,
-        "rep_votes": 10897,
-        "other_votes": 8108,
+        "dem_votes": 186318,
+        "rep_votes": 12382,
+        "other_votes": 10056,
+        "total_votes": 208756,
         "dem_candidate": "Glenn F. Ivey",
         "rep_candidate": "George E. McDermott",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -82.91587631693214
+        "margin_pct": -83.32023989729636
       },
       "5": {
-        "total_votes": 295101,
-        "dem_votes": 204527,
-        "rep_votes": 88555,
-        "other_votes": 2019,
+        "dem_votes": 229408,
+        "rep_votes": 92643,
+        "other_votes": 2339,
+        "total_votes": 324390,
         "dem_candidate": "Adrian Boafo",
         "rep_candidate": "Chris Chaffee",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -39.29908743108292
+        "margin_pct": -42.16067079749684
       },
       "6": {
-        "total_votes": 258628,
-        "dem_votes": 149545,
-        "rep_votes": 101431,
-        "other_votes": 7652,
+        "dem_votes": 165031,
+        "rep_votes": 104682,
+        "other_votes": 8473,
+        "total_votes": 278186,
         "dem_candidate": "April McClain Delaney",
         "rep_candidate": "Robin Ficker",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -18.60355413953632
+        "margin_pct": -21.693758851991113
       },
       "7": {
-        "total_votes": 188244,
-        "dem_votes": 158362,
-        "rep_votes": 29170,
-        "other_votes": 712,
+        "dem_votes": 186984,
+        "rep_votes": 31818,
+        "other_votes": 862,
+        "total_votes": 219664,
         "dem_candidate": "Kweisi Mfume",
         "rep_candidate": "Scott M. Collier",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -68.63007585899152
+        "margin_pct": -70.63788331269575
       },
       "8": {
-        "total_votes": 250306,
-        "dem_votes": 207072,
-        "rep_votes": 38570,
-        "other_votes": 4664,
+        "dem_votes": 245950,
+        "rep_votes": 42947,
+        "other_votes": 5672,
+        "total_votes": 294569,
         "dem_candidate": "Jamie Raskin",
         "rep_candidate": "Cheryl Riley",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -67.31840227561466
+        "margin_pct": -68.91526263795579
       }
     }
   }

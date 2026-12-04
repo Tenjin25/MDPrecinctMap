@@ -79,10 +79,10 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 304622,
         "dem_votes": 124873,
         "rep_votes": 179545,
         "other_votes": 204,
+        "total_votes": 304622,
         "dem_candidate": "Brian E. Frosh",
         "rep_candidate": "Craig Wolf",
         "winner": "Republican",
@@ -90,10 +90,10 @@
         "margin_pct": 17.94748901917787
       },
       "2": {
-        "total_votes": 308408,
         "dem_votes": 176720,
         "rep_votes": 131458,
         "other_votes": 230,
+        "total_votes": 308408,
         "dem_candidate": "Brian E. Frosh",
         "rep_candidate": "Craig Wolf",
         "winner": "Democratic",
@@ -101,10 +101,10 @@
         "margin_pct": -14.676013592384116
       },
       "3": {
-        "total_votes": 317659,
         "dem_votes": 185794,
         "rep_votes": 131647,
         "other_votes": 218,
+        "total_votes": 317659,
         "dem_candidate": "Brian E. Frosh",
         "rep_candidate": "Craig Wolf",
         "winner": "Democratic",
@@ -112,10 +112,10 @@
         "margin_pct": -17.045636988091005
       },
       "4": {
-        "total_votes": 232687,
         "dem_votes": 213163,
         "rep_votes": 19238,
         "other_votes": 286,
+        "total_votes": 232687,
         "dem_candidate": "Brian E. Frosh",
         "rep_candidate": "Craig Wolf",
         "winner": "Democratic",
@@ -123,10 +123,10 @@
         "margin_pct": -83.34157043582151
       },
       "5": {
-        "total_votes": 295076,
         "dem_votes": 194946,
         "rep_votes": 99868,
         "other_votes": 262,
+        "total_votes": 295076,
         "dem_candidate": "Brian E. Frosh",
         "rep_candidate": "Craig Wolf",
         "winner": "Democratic",
@@ -134,10 +134,10 @@
         "margin_pct": -32.221529368705006
       },
       "6": {
-        "total_votes": 272015,
         "dem_votes": 144525,
         "rep_votes": 127323,
         "other_votes": 167,
+        "total_votes": 272015,
         "dem_candidate": "Brian E. Frosh",
         "rep_candidate": "Craig Wolf",
         "winner": "Democratic",
@@ -145,10 +145,10 @@
         "margin_pct": -6.323915960516883
       },
       "7": {
-        "total_votes": 236706,
         "dem_votes": 190758,
         "rep_votes": 45611,
         "other_votes": 337,
+        "total_votes": 236706,
         "dem_candidate": "Brian E. Frosh",
         "rep_candidate": "Craig Wolf",
         "winner": "Democratic",
@@ -156,10 +156,10 @@
         "margin_pct": -61.31952717717337
       },
       "8": {
-        "total_votes": 308615,
         "dem_votes": 244054,
         "rep_votes": 64345,
         "other_votes": 216,
+        "total_votes": 308615,
         "dem_candidate": "Brian E. Frosh",
         "rep_candidate": "Craig Wolf",
         "winner": "Democratic",

@@ -11,15 +11,14 @@ Each election has two statewide files with the standard columns:
 
 ## Coverage rule
 
-For 2020, 2022, and 2024, SBE reports all vote modes at geographic precinct
+For 2020, 2022, 2024, and 2026, SBE reports all vote modes at geographic precinct
 level, so the unified file sums those modes within each real precinct.
 
-The preliminary 2026 files are a temporary exception. SBE has posted live
-unofficial county tables but not its archive precinct CSV. Each reported vote
-mode is therefore retained as an explicit pseudo-precinct, and the county file
-is their exact rollup. Provisional votes and unfinished later mail canvasses are
-not present until SBE reports them. Re-run the converter after the archive CSV
-is published to replace this preliminary snapshot with geographic precincts.
+The 2026 input is SBE's statewide `GG26_AllPrecincts.csv` on its current
+election-data page. It contains 1,979 geographic precincts across all 24
+counties, including early, election-night, both mail-in, and provisional votes.
+The companion `*__precinct_districts.csv` retains SBE's enacted congressional
+and legislative district assignments for each 2026 precinct.
 
 Before 2020, SBE precinct files contain election-night votes only. Absentee,
 provisional, early-voting, and later-canvass votes were published only in the
@@ -40,6 +39,6 @@ python scripts/fetch_md_sbe_results.py
 
 The converter scrapes the official SBE election-data page for each supported
 year, unifies the county files, normalizes office names, and writes UTF-8 CSVs.
-For 2026 it automatically uses the live county-table fallback until a matching
-official precinct archive link appears on the SBE data page.
+For 2026 it reads the current SBE election-data page and requires a complete
+geographic precinct file.
 

@@ -28,11 +28,66 @@
   },
   "general": {
     "results": {
+      "1": {
+        "dem_votes": 117589,
+        "rep_votes": 148939,
+        "other_votes": 265,
+        "total_votes": 266793,
+        "dem_candidate": "Peter Franchot",
+        "rep_candidate": "William Henry Campbell",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 11.750683113874802
+      },
+      "2": {
+        "dem_votes": 147165,
+        "rep_votes": 93560,
+        "other_votes": 269,
+        "total_votes": 240994,
+        "dem_candidate": "Peter Franchot",
+        "rep_candidate": "William Henry Campbell",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -22.243292364125246
+      },
+      "3": {
+        "dem_votes": 136999,
+        "rep_votes": 121500,
+        "other_votes": 279,
+        "total_votes": 258778,
+        "dem_candidate": "Peter Franchot",
+        "rep_candidate": "William Henry Campbell",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -5.989303572946696
+      },
+      "4": {
+        "dem_votes": 138782,
+        "rep_votes": 26526,
+        "other_votes": 153,
+        "total_votes": 165461,
+        "dem_candidate": "Peter Franchot",
+        "rep_candidate": "William Henry Campbell",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -67.84438629042494
+      },
+      "5": {
+        "dem_votes": 154568,
+        "rep_votes": 56878,
+        "other_votes": 118,
+        "total_votes": 211564,
+        "dem_candidate": "Peter Franchot",
+        "rep_candidate": "William Henry Campbell",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -46.17515267247736
+      },
       "6": {
-        "total_votes": 223488,
         "dem_votes": 90596,
         "rep_votes": 132673,
         "other_votes": 219,
+        "total_votes": 223488,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "William Henry Campbell",
         "winner": "Republican",
@@ -40,81 +95,26 @@
         "margin_pct": 18.827409077892327
       },
       "7": {
-        "total_votes": 202272,
         "dem_votes": 156815,
         "rep_votes": 45194,
         "other_votes": 263,
+        "total_votes": 202272,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "William Henry Campbell",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -55.18361414333175
       },
-      "3": {
-        "total_votes": 258778,
-        "dem_votes": 136999,
-        "rep_votes": 121500,
-        "other_votes": 279,
-        "dem_candidate": "Peter Franchot",
-        "rep_candidate": "William Henry Campbell",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -5.989303572946696
-      },
-      "2": {
-        "total_votes": 240994,
-        "dem_votes": 147165,
-        "rep_votes": 93560,
-        "other_votes": 269,
-        "dem_candidate": "Peter Franchot",
-        "rep_candidate": "William Henry Campbell",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -22.243292364125246
-      },
-      "1": {
-        "total_votes": 266793,
-        "dem_votes": 117589,
-        "rep_votes": 148939,
-        "other_votes": 265,
-        "dem_candidate": "Peter Franchot",
-        "rep_candidate": "William Henry Campbell",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 11.750683113874802
-      },
-      "5": {
-        "total_votes": 211564,
-        "dem_votes": 154568,
-        "rep_votes": 56878,
-        "other_votes": 118,
-        "dem_candidate": "Peter Franchot",
-        "rep_candidate": "William Henry Campbell",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -46.17515267247736
-      },
       "8": {
-        "total_votes": 211746,
         "dem_votes": 145322,
         "rep_votes": 66191,
         "other_votes": 233,
+        "total_votes": 211746,
         "dem_candidate": "Peter Franchot",
         "rep_candidate": "William Henry Campbell",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -37.37071774673429
-      },
-      "4": {
-        "total_votes": 165461,
-        "dem_votes": 138782,
-        "rep_votes": 26526,
-        "other_votes": 153,
-        "dem_candidate": "Peter Franchot",
-        "rep_candidate": "William Henry Campbell",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -67.84438629042494
       }
     }
   }

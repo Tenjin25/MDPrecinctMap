@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-07T21:57:17.903255+00:00",
+  "generated_at_utc": "2026-12-04T05:35:40.904056+00:00",
   "files": [
     {
       "contest_type": "attorney_general",
@@ -51,10 +51,10 @@
       "year": 2026,
       "file": "attorney_general_2026.json",
       "rows": 24,
-      "precinct_rows": 0,
-      "county_only": true,
-      "preliminary": true,
-      "total_votes": 2003516
+      "precinct_rows": 1994,
+      "county_only": false,
+      "preliminary": false,
+      "total_votes": 2245516
     },
     {
       "contest_type": "comptroller",
@@ -106,10 +106,10 @@
       "year": 2026,
       "file": "comptroller_2026.json",
       "rows": 24,
-      "precinct_rows": 0,
-      "county_only": true,
-      "preliminary": true,
-      "total_votes": 1988975
+      "precinct_rows": 1994,
+      "county_only": false,
+      "preliminary": false,
+      "total_votes": 2229263
     },
     {
       "contest_type": "governor",
@@ -170,10 +170,10 @@
       "year": 2026,
       "file": "governor_2026.json",
       "rows": 24,
-      "precinct_rows": 0,
-      "county_only": true,
-      "preliminary": true,
-      "total_votes": 2015990
+      "precinct_rows": 1994,
+      "county_only": false,
+      "preliminary": false,
+      "total_votes": 2260605
     },
     {
       "contest_type": "president",

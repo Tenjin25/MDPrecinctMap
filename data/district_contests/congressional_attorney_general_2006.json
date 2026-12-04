@@ -28,93 +28,93 @@
   },
   "general": {
     "results": {
-      "6": {
-        "total_votes": 185256,
-        "dem_votes": 85888,
-        "rep_votes": 99217,
-        "other_votes": 151,
-        "dem_candidate": "Douglas F. Gansler",
-        "rep_candidate": "Scott L. Rolle",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 7.194908666925767
-      },
-      "3": {
-        "total_votes": 247350,
-        "dem_votes": 132020,
-        "rep_votes": 115074,
-        "other_votes": 256,
-        "dem_candidate": "Douglas F. Gansler",
-        "rep_candidate": "Scott L. Rolle",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -6.851020820699413
-      },
-      "5": {
-        "total_votes": 191283,
-        "dem_votes": 119016,
-        "rep_votes": 72127,
-        "other_votes": 140,
-        "dem_candidate": "Douglas F. Gansler",
-        "rep_candidate": "Scott L. Rolle",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -24.512894507091588
-      },
-      "7": {
-        "total_votes": 196889,
-        "dem_votes": 152631,
-        "rep_votes": 43889,
-        "other_votes": 369,
-        "dem_candidate": "Douglas F. Gansler",
-        "rep_candidate": "Scott L. Rolle",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -55.23010427195019
-      },
-      "2": {
-        "total_votes": 248631,
-        "dem_votes": 130428,
-        "rep_votes": 117929,
-        "other_votes": 274,
-        "dem_candidate": "Douglas F. Gansler",
-        "rep_candidate": "Scott L. Rolle",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -5.027128555972506
-      },
       "1": {
-        "total_votes": 244065,
         "dem_votes": 107105,
         "rep_votes": 136774,
         "other_votes": 186,
+        "total_votes": 244065,
         "dem_candidate": "Douglas F. Gansler",
         "rep_candidate": "Scott L. Rolle",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 12.156187900764142
       },
-      "8": {
-        "total_votes": 244406,
-        "dem_votes": 183662,
-        "rep_votes": 60351,
-        "other_votes": 393,
+      "2": {
+        "dem_votes": 130428,
+        "rep_votes": 117929,
+        "other_votes": 274,
+        "total_votes": 248631,
         "dem_candidate": "Douglas F. Gansler",
         "rep_candidate": "Scott L. Rolle",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -50.453344025924075
+        "margin_pct": -5.027128555972506
+      },
+      "3": {
+        "dem_votes": 132020,
+        "rep_votes": 115074,
+        "other_votes": 256,
+        "total_votes": 247350,
+        "dem_candidate": "Douglas F. Gansler",
+        "rep_candidate": "Scott L. Rolle",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -6.851020820699413
       },
       "4": {
-        "total_votes": 153210,
         "dem_votes": 132814,
         "rep_votes": 20217,
         "other_votes": 179,
+        "total_votes": 153210,
         "dem_candidate": "Douglas F. Gansler",
         "rep_candidate": "Scott L. Rolle",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -73.49193916846158
+      },
+      "5": {
+        "dem_votes": 119016,
+        "rep_votes": 72127,
+        "other_votes": 140,
+        "total_votes": 191283,
+        "dem_candidate": "Douglas F. Gansler",
+        "rep_candidate": "Scott L. Rolle",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -24.512894507091588
+      },
+      "6": {
+        "dem_votes": 85888,
+        "rep_votes": 99217,
+        "other_votes": 151,
+        "total_votes": 185256,
+        "dem_candidate": "Douglas F. Gansler",
+        "rep_candidate": "Scott L. Rolle",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 7.194908666925767
+      },
+      "7": {
+        "dem_votes": 152631,
+        "rep_votes": 43889,
+        "other_votes": 369,
+        "total_votes": 196889,
+        "dem_candidate": "Douglas F. Gansler",
+        "rep_candidate": "Scott L. Rolle",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -55.23010427195019
+      },
+      "8": {
+        "dem_votes": 183662,
+        "rep_votes": 60351,
+        "other_votes": 393,
+        "total_votes": 244406,
+        "dem_candidate": "Douglas F. Gansler",
+        "rep_candidate": "Scott L. Rolle",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -50.453344025924075
       }
     }
   }

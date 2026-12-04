@@ -79,10 +79,10 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 309462,
         "dem_votes": 67999,
         "rep_votes": 237910,
         "other_votes": 3553,
+        "total_votes": 309462,
         "dem_candidate": "Ben Jealous",
         "rep_candidate": "Larry Hogan",
         "winner": "Republican",
@@ -90,10 +90,10 @@
         "margin_pct": 54.90528724043663
       },
       "2": {
-        "total_votes": 310851,
         "dem_votes": 107812,
         "rep_votes": 199688,
         "other_votes": 3351,
+        "total_votes": 310851,
         "dem_candidate": "Ben Jealous",
         "rep_candidate": "Larry Hogan",
         "winner": "Republican",
@@ -101,10 +101,10 @@
         "margin_pct": 29.55628259198137
       },
       "3": {
-        "total_votes": 321475,
         "dem_votes": 111462,
         "rep_votes": 206380,
         "other_votes": 3633,
+        "total_votes": 321475,
         "dem_candidate": "Ben Jealous",
         "rep_candidate": "Larry Hogan",
         "winner": "Republican",
@@ -112,10 +112,10 @@
         "margin_pct": 29.525779609611945
       },
       "4": {
-        "total_votes": 234847,
         "dem_votes": 170581,
         "rep_votes": 61832,
         "other_votes": 2434,
+        "total_votes": 234847,
         "dem_candidate": "Ben Jealous",
         "rep_candidate": "Larry Hogan",
         "winner": "Democratic",
@@ -123,10 +123,10 @@
         "margin_pct": -46.30631858188522
       },
       "5": {
-        "total_votes": 299587,
         "dem_votes": 133770,
         "rep_votes": 162700,
         "other_votes": 3117,
+        "total_votes": 299587,
         "dem_candidate": "Ben Jealous",
         "rep_candidate": "Larry Hogan",
         "winner": "Republican",
@@ -134,10 +134,10 @@
         "margin_pct": 9.656627290236225
       },
       "6": {
-        "total_votes": 276929,
         "dem_votes": 93604,
         "rep_votes": 179740,
         "other_votes": 3585,
+        "total_votes": 276929,
         "dem_candidate": "Ben Jealous",
         "rep_candidate": "Larry Hogan",
         "winner": "Republican",
@@ -145,10 +145,10 @@
         "margin_pct": 31.10400138663701
       },
       "7": {
-        "total_votes": 238959,
         "dem_votes": 144866,
         "rep_votes": 90802,
         "other_votes": 3291,
+        "total_votes": 238959,
         "dem_candidate": "Ben Jealous",
         "rep_candidate": "Larry Hogan",
         "winner": "Democratic",
@@ -156,10 +156,10 @@
         "margin_pct": -22.624801744232272
       },
       "8": {
-        "total_votes": 312402,
         "dem_votes": 172545,
         "rep_votes": 136592,
         "other_votes": 3265,
+        "total_votes": 312402,
         "dem_candidate": "Ben Jealous",
         "rep_candidate": "Larry Hogan",
         "winner": "Democratic",

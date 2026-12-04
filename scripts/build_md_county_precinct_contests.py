@@ -110,7 +110,7 @@ def result_fields(dem: int, rep: int, other: int, dem_candidate: str, rep_candid
 
 
 def build_slice(contest_type, office, year, weights, target_keys, targets_by_county):
-    county_only = year in {2002, 2026}
+    county_only = year == 2002
     if year == 2002:
         path = DATA / "openelections" / f"{DATES[year]}__md__general__county.csv"
     elif county_only:
@@ -226,8 +226,8 @@ def main():
                     "contest_type": contest_type, "year": year,
                     "precinct_geometry": None if county_only else "VTD20", "generated_at_utc": generated_at,
                     "county_only": county_only,
-                    "preliminary": year == 2026,
-                    "missing_vote_modes": ["Provisional"] if year == 2026 else [],
+                    "preliminary": False,
+                    "missing_vote_modes": [],
                     "source": str(input_path.relative_to(ROOT)).replace("\\", "/"),
                     "source_precincts": source_count, "directly_matched_source_precincts": matched,
                     "allocation_method": "county_totals_only" if county_only else "whole_vote_largest_remainder_block_crosswalk_with_county_imputation",
@@ -240,7 +240,7 @@ def main():
                 "contest_type": contest_type, "year": year, "file": filename,
                 "rows": len(county_rows), "precinct_rows": len(precinct_rows),
                 "county_only": county_only,
-                "preliminary": year == 2026,
+                "preliminary": False,
                 "total_votes": sum(row["total_votes"] for row in county_rows),
             })
             print(f"wrote data/contests/{filename} ({len(county_rows)} counties; {len(precinct_rows)} VTD20 precincts)")

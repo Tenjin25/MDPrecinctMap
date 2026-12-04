@@ -28,11 +28,66 @@
   },
   "general": {
     "results": {
+      "1": {
+        "dem_votes": 130380,
+        "rep_votes": 130168,
+        "other_votes": 5,
+        "total_votes": 260553,
+        "dem_candidate": "Paul S. Sarbanes",
+        "rep_candidate": "Paul H. Rappaport",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -0.08136540358391575
+      },
+      "2": {
+        "dem_votes": 161325,
+        "rep_votes": 103382,
+        "other_votes": 15,
+        "total_votes": 264722,
+        "dem_candidate": "Paul S. Sarbanes",
+        "rep_candidate": "Paul H. Rappaport",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -21.888245026858364
+      },
+      "3": {
+        "dem_votes": 141779,
+        "rep_votes": 125217,
+        "other_votes": 24,
+        "total_votes": 267020,
+        "dem_candidate": "Paul S. Sarbanes",
+        "rep_candidate": "Paul H. Rappaport",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -6.20253164556962
+      },
+      "4": {
+        "dem_votes": 158239,
+        "rep_votes": 39892,
+        "other_votes": 2,
+        "total_votes": 198133,
+        "dem_candidate": "Paul S. Sarbanes",
+        "rep_candidate": "Paul H. Rappaport",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -59.73108972256009
+      },
+      "5": {
+        "dem_votes": 154006,
+        "rep_votes": 56259,
+        "other_votes": 8,
+        "total_votes": 210273,
+        "dem_candidate": "Paul S. Sarbanes",
+        "rep_candidate": "Paul H. Rappaport",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -46.48575898950412
+      },
       "6": {
-        "total_votes": 244930,
         "dem_votes": 115971,
         "rep_votes": 128952,
         "other_votes": 7,
+        "total_votes": 244930,
         "dem_candidate": "Paul S. Sarbanes",
         "rep_candidate": "Paul H. Rappaport",
         "winner": "Republican",
@@ -40,81 +95,26 @@
         "margin_pct": 5.299881598824154
       },
       "7": {
-        "total_votes": 233488,
         "dem_votes": 186444,
         "rep_votes": 47040,
         "other_votes": 4,
+        "total_votes": 233488,
         "dem_candidate": "Paul S. Sarbanes",
         "rep_candidate": "Paul H. Rappaport",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -59.70499554580964
       },
-      "3": {
-        "total_votes": 267020,
-        "dem_votes": 141779,
-        "rep_votes": 125217,
-        "other_votes": 24,
-        "dem_candidate": "Paul S. Sarbanes",
-        "rep_candidate": "Paul H. Rappaport",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -6.20253164556962
-      },
-      "2": {
-        "total_votes": 264722,
-        "dem_votes": 161325,
-        "rep_votes": 103382,
-        "other_votes": 15,
-        "dem_candidate": "Paul S. Sarbanes",
-        "rep_candidate": "Paul H. Rappaport",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -21.888245026858364
-      },
-      "1": {
-        "total_votes": 260553,
-        "dem_votes": 130380,
-        "rep_votes": 130168,
-        "other_votes": 5,
-        "dem_candidate": "Paul S. Sarbanes",
-        "rep_candidate": "Paul H. Rappaport",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -0.08136540358391575
-      },
-      "5": {
-        "total_votes": 210273,
-        "dem_votes": 154006,
-        "rep_votes": 56259,
-        "other_votes": 8,
-        "dem_candidate": "Paul S. Sarbanes",
-        "rep_candidate": "Paul H. Rappaport",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -46.48575898950412
-      },
       "8": {
-        "total_votes": 289877,
         "dem_votes": 198523,
         "rep_votes": 91339,
         "other_votes": 15,
+        "total_votes": 289877,
         "dem_candidate": "Paul S. Sarbanes",
         "rep_candidate": "Paul H. Rappaport",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -36.975682789596966
-      },
-      "4": {
-        "total_votes": 198133,
-        "dem_votes": 158239,
-        "rep_votes": 39892,
-        "other_votes": 2,
-        "dem_candidate": "Paul S. Sarbanes",
-        "rep_candidate": "Paul H. Rappaport",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -59.73108972256009
       }
     }
   }

@@ -16,10 +16,10 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 293358,
         "dem_votes": 126511,
         "rep_votes": 159673,
         "other_votes": 7174,
+        "total_votes": 293358,
         "dem_candidate": "Heather R. Mizeur",
         "rep_candidate": "Andy Harris",
         "winner": "Republican",
@@ -27,10 +27,10 @@
         "margin_pct": 11.304276685824147
       },
       "2": {
-        "total_votes": 268434,
         "dem_votes": 158998,
         "rep_votes": 109075,
         "other_votes": 361,
+        "total_votes": 268434,
         "dem_candidate": "C.A. Dutch Ruppersberger",
         "rep_candidate": "Nicolee Ambrose",
         "winner": "Democratic",
@@ -38,10 +38,10 @@
         "margin_pct": -18.59786763226715
       },
       "3": {
-        "total_votes": 291602,
         "dem_votes": 175514,
         "rep_votes": 115801,
         "other_votes": 287,
+        "total_votes": 291602,
         "dem_candidate": "John Sarbanes",
         "rep_candidate": "Yuripzy Morgan",
         "winner": "Democratic",
@@ -49,10 +49,10 @@
         "margin_pct": -20.47756874095514
       },
       "4": {
-        "total_votes": 160009,
         "dem_votes": 144168,
         "rep_votes": 15441,
         "other_votes": 400,
+        "total_votes": 160009,
         "dem_candidate": "Glenn F. Ivey",
         "rep_candidate": "Jeff Warner",
         "winner": "Democratic",
@@ -60,10 +60,10 @@
         "margin_pct": -80.4498496959546
       },
       "5": {
-        "total_votes": 276920,
         "dem_votes": 182478,
         "rep_votes": 94000,
         "other_votes": 442,
+        "total_votes": 276920,
         "dem_candidate": "Steny Hoyer",
         "rep_candidate": "Chris Palombi",
         "winner": "Democratic",
@@ -71,10 +71,10 @@
         "margin_pct": -31.950743897154414
       },
       "6": {
-        "total_votes": 256398,
         "dem_votes": 140295,
         "rep_votes": 115771,
         "other_votes": 332,
+        "total_votes": 256398,
         "dem_candidate": "David J. Trone",
         "rep_candidate": "Neil C. Parrott",
         "winner": "Democratic",
@@ -82,10 +82,10 @@
         "margin_pct": -9.564817198262077
       },
       "7": {
-        "total_votes": 184801,
         "dem_votes": 151640,
         "rep_votes": 32737,
         "other_votes": 424,
+        "total_votes": 184801,
         "dem_candidate": "Kweisi Mfume",
         "rep_candidate": "Scott M. Collier",
         "winner": "Democratic",
@@ -93,10 +93,10 @@
         "margin_pct": -64.34110205031358
       },
       "8": {
-        "total_votes": 264206,
         "dem_votes": 211842,
         "rep_votes": 47965,
         "other_votes": 4399,
+        "total_votes": 264206,
         "dem_candidate": "Jamie Raskin",
         "rep_candidate": "Gregory Thomas Coll",
         "winner": "Democratic",

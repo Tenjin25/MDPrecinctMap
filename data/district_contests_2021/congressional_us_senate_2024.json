@@ -79,10 +79,10 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 424850,
         "dem_votes": 132764,
         "rep_votes": 274896,
         "other_votes": 17190,
+        "total_votes": 424850,
         "dem_candidate": "Angela Alsobrooks",
         "rep_candidate": "Larry Hogan",
         "winner": "Republican",
@@ -90,10 +90,10 @@
         "margin_pct": 33.45463104625162
       },
       "2": {
-        "total_votes": 365892,
         "dem_votes": 198110,
         "rep_votes": 158795,
         "other_votes": 8987,
+        "total_votes": 365892,
         "dem_candidate": "Angela Alsobrooks",
         "rep_candidate": "Larry Hogan",
         "winner": "Democratic",
@@ -101,10 +101,10 @@
         "margin_pct": -10.744973926732479
       },
       "3": {
-        "total_votes": 427618,
         "dem_votes": 211211,
         "rep_votes": 207231,
         "other_votes": 9176,
+        "total_votes": 427618,
         "dem_candidate": "Angela Alsobrooks",
         "rep_candidate": "Larry Hogan",
         "winner": "Democratic",
@@ -112,10 +112,10 @@
         "margin_pct": -0.9307372467950368
       },
       "4": {
-        "total_votes": 303513,
         "dem_votes": 236279,
         "rep_votes": 63201,
         "other_votes": 4033,
+        "total_votes": 303513,
         "dem_candidate": "Angela Alsobrooks",
         "rep_candidate": "Larry Hogan",
         "winner": "Democratic",
@@ -123,10 +123,10 @@
         "margin_pct": -57.024905028779656
       },
       "5": {
-        "total_votes": 389765,
         "dem_votes": 259203,
         "rep_votes": 122157,
         "other_votes": 8405,
+        "total_votes": 389765,
         "dem_candidate": "Angela Alsobrooks",
         "rep_candidate": "Larry Hogan",
         "winner": "Democratic",
@@ -134,10 +134,10 @@
         "margin_pct": -35.16118686901081
       },
       "6": {
-        "total_votes": 420753,
         "dem_votes": 147065,
         "rep_votes": 257407,
         "other_votes": 16281,
+        "total_votes": 420753,
         "dem_candidate": "Angela Alsobrooks",
         "rep_candidate": "Larry Hogan",
         "winner": "Republican",
@@ -145,10 +145,10 @@
         "margin_pct": 26.224887285414482
       },
       "7": {
-        "total_votes": 308258,
         "dem_votes": 218349,
         "rep_votes": 83164,
         "other_votes": 6745,
+        "total_votes": 308258,
         "dem_candidate": "Angela Alsobrooks",
         "rep_candidate": "Larry Hogan",
         "winner": "Democratic",
@@ -156,10 +156,10 @@
         "margin_pct": -43.85449850449948
       },
       "8": {
-        "total_votes": 380729,
         "dem_votes": 247931,
         "rep_votes": 127493,
         "other_votes": 5305,
+        "total_votes": 380729,
         "dem_candidate": "Angela Alsobrooks",
         "rep_candidate": "Larry Hogan",
         "winner": "Democratic",

@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "status": "modern_precinct_crosswalk",
+    "scope": "congressional",
+    "contest_type": "attorney_general",
+    "year": 2026,
+    "district_lines_year": 2021,
+    "vtd_vintage": 2020,
+    "generated_at_utc": "2026-12-04T05:42:49.556093+00:00",
+    "source": "Maryland SBE 2026 precinct returns via 2020-block official-BEF crosswalk",
+    "input_file": "data/openelections/md_sbe/20261103__md__general__precinct.csv",
+    "crosswalk": [
+      "data/crosswalks_bef/precinct_to_congressional_2021_mcrc.csv",
+      "data/crosswalks_vtd20/precinct2024_to_vtd20.csv"
+    ],
+    "county_constrained_aggregation": true,
+    "county_constrained_method": "Preserve each county/party total exactly; bridge 2024 precincts through VTD20 to the MCRC crosswalk; allocate remaining unmatched precincts with county-local evidence; largest-remainder round within each county/party; then sum county contributions into districts.",
+    "diagnostics": {
+      "input_votes": 2245516.0,
+      "direct_geographic_votes": 2236277.0,
+      "unmatched_geographic_votes": 9239.0,
+      "imputed_votes": 9239.0,
+      "pseudo_votes": 0.0,
+      "allocated_votes": 2245516,
+      "matched_precinct_keys": 1949,
+      "unmatched_precinct_keys": 30,
+      "county_total_checks": 72,
+      "direct_vote_coverage_pct": 99.58855781922729,
+      "direct_geographic_vote_coverage_pct": 99.58855781922729,
+      "legacy_bef_votes": 2173493,
+      "2024_vtd20_bridge_votes": 62784,
+      "county_imputation_votes": 9239,
+      "legacy_bef_precincts": 1822,
+      "2024_vtd20_bridge_precincts": 127,
+      "county_imputation_precincts": 30
+    }
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 144127,
+        "rep_votes": 172281,
+        "other_votes": 252,
+        "total_votes": 316660,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "James B. Rutledge, III",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 8.89092401945304
+      },
+      "2": {
+        "dem_votes": 189885,
+        "rep_votes": 80579,
+        "other_votes": 305,
+        "total_votes": 270769,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "James B. Rutledge, III",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -40.36872758698374
+      },
+      "3": {
+        "dem_votes": 219458,
+        "rep_votes": 108329,
+        "other_votes": 398,
+        "total_votes": 328185,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "James B. Rutledge, III",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -33.86169386169386
+      },
+      "4": {
+        "dem_votes": 208547,
+        "rep_votes": 19894,
+        "other_votes": 287,
+        "total_votes": 228728,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "James B. Rutledge, III",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -82.47918925536007
+      },
+      "5": {
+        "dem_votes": 228465,
+        "rep_votes": 63073,
+        "other_votes": 251,
+        "total_votes": 291789,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "James B. Rutledge, III",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -56.682054498284714
+      },
+      "6": {
+        "dem_votes": 158310,
+        "rep_votes": 147190,
+        "other_votes": 227,
+        "total_votes": 305727,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "James B. Rutledge, III",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -3.6372319095140435
+      },
+      "7": {
+        "dem_votes": 191347,
+        "rep_votes": 34770,
+        "other_votes": 323,
+        "total_votes": 226440,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "James B. Rutledge, III",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -69.14723547076488
+      },
+      "8": {
+        "dem_votes": 227867,
+        "rep_votes": 49036,
+        "other_votes": 315,
+        "total_votes": 277218,
+        "dem_candidate": "Anthony G. Brown",
+        "rep_candidate": "James B. Rutledge, III",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -64.50915885692848
+      }
+    }
+  }
+}

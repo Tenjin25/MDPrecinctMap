@@ -29,252 +29,32 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 58448,
         "dem_votes": 18783,
         "rep_votes": 39112,
         "other_votes": 553,
+        "total_votes": 58448,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 34.78134410073912
       },
-      "32": {
-        "total_votes": 42135,
-        "dem_votes": 20140,
-        "rep_votes": 21463,
-        "other_votes": 532,
+      "2": {
+        "dem_votes": 16974,
+        "rep_votes": 29439,
+        "other_votes": 512,
+        "total_votes": 46925,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 3.1399074403702385
-      },
-      "12": {
-        "total_votes": 50999,
-        "dem_votes": 28820,
-        "rep_votes": 21476,
-        "other_votes": 703,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -14.400282358477618
-      },
-      "31": {
-        "total_votes": 57550,
-        "dem_votes": 19937,
-        "rep_votes": 36872,
-        "other_votes": 741,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 29.42658557775847
-      },
-      "33": {
-        "total_votes": 60496,
-        "dem_votes": 25470,
-        "rep_votes": 34201,
-        "other_votes": 825,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 14.432359164242264
-      },
-      "21": {
-        "total_votes": 36202,
-        "dem_votes": 23516,
-        "rep_votes": 12194,
-        "other_votes": 492,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -31.27451522015358
-      },
-      "30": {
-        "total_votes": 57892,
-        "dem_votes": 27845,
-        "rep_votes": 29324,
-        "other_votes": 723,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 2.554757133973606
-      },
-      "27": {
-        "total_votes": 55668,
-        "dem_votes": 28964,
-        "rep_votes": 26279,
-        "other_votes": 425,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -4.823237766760077
-      },
-      "44": {
-        "total_votes": 52767,
-        "dem_votes": 34996,
-        "rep_votes": 17031,
-        "other_votes": 740,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -34.045899899558435
-      },
-      "10": {
-        "total_votes": 49814,
-        "dem_votes": 31702,
-        "rep_votes": 17488,
-        "other_votes": 624,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -28.534147026940214
-      },
-      "11": {
-        "total_votes": 55490,
-        "dem_votes": 30812,
-        "rep_votes": 24071,
-        "other_votes": 607,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -12.148134799062895
-      },
-      "42": {
-        "total_votes": 65745,
-        "dem_votes": 21855,
-        "rep_votes": 42809,
-        "other_votes": 1081,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 31.871625218647804
-      },
-      "43": {
-        "total_votes": 51565,
-        "dem_votes": 39836,
-        "rep_votes": 11045,
-        "other_votes": 684,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -55.83438378745274
-      },
-      "7": {
-        "total_votes": 62835,
-        "dem_votes": 21827,
-        "rep_votes": 40154,
-        "other_votes": 854,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 29.166865600381954
-      },
-      "8": {
-        "total_votes": 49547,
-        "dem_votes": 23516,
-        "rep_votes": 25294,
-        "other_votes": 737,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 3.5885119179768705
-      },
-      "6": {
-        "total_votes": 45647,
-        "dem_votes": 21247,
-        "rep_votes": 23777,
-        "other_votes": 623,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 5.5425329156352
-      },
-      "29": {
-        "total_votes": 47119,
-        "dem_votes": 17423,
-        "rep_votes": 29176,
-        "other_votes": 520,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 24.943228846113033
-      },
-      "36": {
-        "total_votes": 53597,
-        "dem_votes": 20845,
-        "rep_votes": 32139,
-        "other_votes": 613,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 21.072074929566952
-      },
-      "37": {
-        "total_votes": 56650,
-        "dem_votes": 23119,
-        "rep_votes": 32953,
-        "other_votes": 578,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 17.359223300970875
-      },
-      "5": {
-        "total_votes": 56713,
-        "dem_votes": 16994,
-        "rep_votes": 38934,
-        "other_votes": 785,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 38.68601555198985
-      },
-      "35": {
-        "total_votes": 60468,
-        "dem_votes": 18635,
-        "rep_votes": 41072,
-        "other_votes": 761,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 37.105576503274456
-      },
-      "28": {
-        "total_votes": 45350,
-        "dem_votes": 22365,
-        "rep_votes": 22632,
-        "other_votes": 353,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 0.5887541345093715
+        "margin_pct": 26.563665423548215
       },
       "3": {
-        "total_votes": 34032,
         "dem_votes": 16370,
         "rep_votes": 17274,
         "other_votes": 388,
+        "total_votes": 34032,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Republican",
@@ -282,109 +62,153 @@
         "margin_pct": 2.6563234602726844
       },
       "4": {
-        "total_votes": 61063,
         "dem_votes": 21511,
         "rep_votes": 38848,
         "other_votes": 704,
+        "total_votes": 61063,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 28.391988601935708
       },
-      "2": {
-        "total_votes": 46925,
-        "dem_votes": 16974,
-        "rep_votes": 29439,
-        "other_votes": 512,
+      "5": {
+        "dem_votes": 16994,
+        "rep_votes": 38934,
+        "other_votes": 785,
+        "total_votes": 56713,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 26.563665423548215
+        "margin_pct": 38.68601555198985
       },
-      "15": {
-        "total_votes": 55505,
-        "dem_votes": 33441,
-        "rep_votes": 21471,
-        "other_votes": 593,
-        "dem_candidate": "John F. Kerry",
-        "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -21.56562471849383
-      },
-      "34": {
-        "total_votes": 49448,
-        "dem_votes": 20848,
-        "rep_votes": 27945,
-        "other_votes": 655,
+      "6": {
+        "dem_votes": 21247,
+        "rep_votes": 23777,
+        "other_votes": 623,
+        "total_votes": 45647,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Republican",
         "winner_party": "REP",
-        "margin_pct": 14.352451059699078
+        "margin_pct": 5.5425329156352
       },
-      "13": {
-        "total_votes": 52252,
-        "dem_votes": 30813,
-        "rep_votes": 20718,
-        "other_votes": 721,
+      "7": {
+        "dem_votes": 21827,
+        "rep_votes": 40154,
+        "other_votes": 854,
+        "total_votes": 62835,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -19.319834647477606
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 29.166865600381954
+      },
+      "8": {
+        "dem_votes": 23516,
+        "rep_votes": 25294,
+        "other_votes": 737,
+        "total_votes": 49547,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 3.5885119179768705
       },
       "9": {
-        "total_votes": 51213,
         "dem_votes": 22220,
         "rep_votes": 28316,
         "other_votes": 677,
+        "total_votes": 51213,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 11.903227696092788
       },
+      "10": {
+        "dem_votes": 31702,
+        "rep_votes": 17488,
+        "other_votes": 624,
+        "total_votes": 49814,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -28.534147026940214
+      },
+      "11": {
+        "dem_votes": 30812,
+        "rep_votes": 24071,
+        "other_votes": 607,
+        "total_votes": 55490,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -12.148134799062895
+      },
+      "12": {
+        "dem_votes": 28820,
+        "rep_votes": 21476,
+        "other_votes": 703,
+        "total_votes": 50999,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -14.400282358477618
+      },
+      "13": {
+        "dem_votes": 30813,
+        "rep_votes": 20718,
+        "other_votes": 721,
+        "total_votes": 52252,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -19.319834647477606
+      },
       "14": {
-        "total_votes": 61229,
         "dem_votes": 36503,
         "rep_votes": 24095,
         "other_votes": 631,
+        "total_votes": 61229,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -20.264907151839815
       },
-      "19": {
-        "total_votes": 55858,
-        "dem_votes": 36337,
-        "rep_votes": 18901,
-        "other_votes": 620,
+      "15": {
+        "dem_votes": 33441,
+        "rep_votes": 21471,
+        "other_votes": 593,
+        "total_votes": 55505,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -31.214866268036808
+        "margin_pct": -21.56562471849383
       },
-      "39": {
-        "total_votes": 37262,
-        "dem_votes": 23341,
-        "rep_votes": 13485,
-        "other_votes": 436,
+      "16": {
+        "dem_votes": 44658,
+        "rep_votes": 19738,
+        "other_votes": 754,
+        "total_votes": 65150,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -26.450539423541407
+        "margin_pct": -38.25019186492709
       },
       "17": {
-        "total_votes": 38555,
         "dem_votes": 25159,
         "rep_votes": 12925,
         "other_votes": 471,
+        "total_votes": 38555,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
@@ -392,54 +216,54 @@
         "margin_pct": -31.73129295811179
       },
       "18": {
-        "total_votes": 50548,
         "dem_votes": 35590,
         "rep_votes": 14237,
         "other_votes": 721,
+        "total_votes": 50548,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -42.24301653873546
       },
-      "16": {
-        "total_votes": 65150,
-        "dem_votes": 44658,
-        "rep_votes": 19738,
-        "other_votes": 754,
+      "19": {
+        "dem_votes": 36337,
+        "rep_votes": 18901,
+        "other_votes": 620,
+        "total_votes": 55858,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -38.25019186492709
+        "margin_pct": -31.214866268036808
       },
       "20": {
-        "total_votes": 46013,
         "dem_votes": 36663,
         "rep_votes": 8686,
         "other_votes": 664,
+        "total_votes": 46013,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -60.80238193553995
       },
-      "47": {
-        "total_votes": 31633,
-        "dem_votes": 27374,
-        "rep_votes": 4002,
-        "other_votes": 257,
+      "21": {
+        "dem_votes": 23516,
+        "rep_votes": 12194,
+        "other_votes": 492,
+        "total_votes": 36202,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -73.88486706919988
+        "margin_pct": -31.27451522015358
       },
       "22": {
-        "total_votes": 40444,
         "dem_votes": 32418,
         "rep_votes": 7542,
         "other_votes": 484,
+        "total_votes": 40444,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
@@ -447,21 +271,32 @@
         "margin_pct": -61.50726931065177
       },
       "23": {
-        "total_votes": 52541,
         "dem_votes": 37085,
         "rep_votes": 15003,
         "other_votes": 453,
+        "total_votes": 52541,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -42.02813041243981
       },
+      "24": {
+        "dem_votes": 43261,
+        "rep_votes": 5396,
+        "other_votes": 261,
+        "total_votes": 48918,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -77.40504517764421
+      },
       "25": {
-        "total_votes": 48947,
         "dem_votes": 43639,
         "rep_votes": 5098,
         "other_votes": 210,
+        "total_votes": 48947,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
@@ -469,81 +304,246 @@
         "margin_pct": -78.74027008805443
       },
       "26": {
-        "total_votes": 53203,
         "dem_votes": 46167,
         "rep_votes": 6774,
         "other_votes": 262,
+        "total_votes": 53203,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -74.04281713437211
       },
-      "24": {
-        "total_votes": 48918,
-        "dem_votes": 43261,
-        "rep_votes": 5396,
-        "other_votes": 261,
+      "27": {
+        "dem_votes": 28964,
+        "rep_votes": 26279,
+        "other_votes": 425,
+        "total_votes": 55668,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -77.40504517764421
+        "margin_pct": -4.823237766760077
+      },
+      "28": {
+        "dem_votes": 22365,
+        "rep_votes": 22632,
+        "other_votes": 353,
+        "total_votes": 45350,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 0.5887541345093715
+      },
+      "29": {
+        "dem_votes": 17423,
+        "rep_votes": 29176,
+        "other_votes": 520,
+        "total_votes": 47119,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 24.943228846113033
+      },
+      "30": {
+        "dem_votes": 27845,
+        "rep_votes": 29324,
+        "other_votes": 723,
+        "total_votes": 57892,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 2.554757133973606
+      },
+      "31": {
+        "dem_votes": 19937,
+        "rep_votes": 36872,
+        "other_votes": 741,
+        "total_votes": 57550,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 29.42658557775847
+      },
+      "32": {
+        "dem_votes": 20140,
+        "rep_votes": 21463,
+        "other_votes": 532,
+        "total_votes": 42135,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 3.1399074403702385
+      },
+      "33": {
+        "dem_votes": 25470,
+        "rep_votes": 34201,
+        "other_votes": 825,
+        "total_votes": 60496,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 14.432359164242264
+      },
+      "34": {
+        "dem_votes": 20848,
+        "rep_votes": 27945,
+        "other_votes": 655,
+        "total_votes": 49448,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 14.352451059699078
+      },
+      "35": {
+        "dem_votes": 18635,
+        "rep_votes": 41072,
+        "other_votes": 761,
+        "total_votes": 60468,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 37.105576503274456
+      },
+      "36": {
+        "dem_votes": 20845,
+        "rep_votes": 32139,
+        "other_votes": 613,
+        "total_votes": 53597,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 21.072074929566952
+      },
+      "37": {
+        "dem_votes": 23119,
+        "rep_votes": 32953,
+        "other_votes": 578,
+        "total_votes": 56650,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 17.359223300970875
       },
       "38": {
-        "total_votes": 54599,
         "dem_votes": 20971,
         "rep_votes": 33100,
         "other_votes": 528,
+        "total_votes": 54599,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Republican",
         "winner_party": "REP",
         "margin_pct": 22.214692576787122
       },
-      "46": {
-        "total_votes": 35908,
-        "dem_votes": 24126,
-        "rep_votes": 11149,
-        "other_votes": 633,
+      "39": {
+        "dem_votes": 23341,
+        "rep_votes": 13485,
+        "other_votes": 436,
+        "total_votes": 37262,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -36.13957892391667
+        "margin_pct": -26.450539423541407
       },
       "40": {
-        "total_votes": 48560,
         "dem_votes": 43335,
         "rep_votes": 4771,
         "other_votes": 454,
+        "total_votes": 48560,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -79.41515650741351
       },
+      "41": {
+        "dem_votes": 40900,
+        "rep_votes": 8173,
+        "other_votes": 429,
+        "total_votes": 49502,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -66.1124803038261
+      },
+      "42": {
+        "dem_votes": 21855,
+        "rep_votes": 42809,
+        "other_votes": 1081,
+        "total_votes": 65745,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 31.871625218647804
+      },
+      "43": {
+        "dem_votes": 39836,
+        "rep_votes": 11045,
+        "other_votes": 684,
+        "total_votes": 51565,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -55.83438378745274
+      },
+      "44": {
+        "dem_votes": 34996,
+        "rep_votes": 17031,
+        "other_votes": 740,
+        "total_votes": 52767,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -34.045899899558435
+      },
       "45": {
-        "total_votes": 44673,
         "dem_votes": 36149,
         "rep_votes": 8121,
         "other_votes": 403,
+        "total_votes": 44673,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -62.740357710473894
       },
-      "41": {
-        "total_votes": 49502,
-        "dem_votes": 40900,
-        "rep_votes": 8173,
-        "other_votes": 429,
+      "46": {
+        "dem_votes": 24126,
+        "rep_votes": 11149,
+        "other_votes": 633,
+        "total_votes": 35908,
         "dem_candidate": "John F. Kerry",
         "rep_candidate": "George W. Bush",
         "winner": "Democratic",
         "winner_party": "DEM",
-        "margin_pct": -66.1124803038261
+        "margin_pct": -36.13957892391667
+      },
+      "47": {
+        "dem_votes": 27374,
+        "rep_votes": 4002,
+        "other_votes": 257,
+        "total_votes": 31633,
+        "dem_candidate": "John F. Kerry",
+        "rep_candidate": "George W. Bush",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -73.88486706919988
       }
     }
   }

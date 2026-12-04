@@ -28,11 +28,66 @@
   },
   "general": {
     "results": {
+      "1": {
+        "dem_votes": 87539,
+        "rep_votes": 149828,
+        "other_votes": 10178,
+        "total_votes": 247545,
+        "dem_candidate": "Brian E. Frosh",
+        "rep_candidate": "Jeffrey N. Pritzker",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 25.16269769132885
+      },
+      "2": {
+        "dem_votes": 125169,
+        "rep_votes": 90958,
+        "other_votes": 8730,
+        "total_votes": 224857,
+        "dem_candidate": "Brian E. Frosh",
+        "rep_candidate": "Jeffrey N. Pritzker",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -15.214558586123625
+      },
+      "3": {
+        "dem_votes": 113457,
+        "rep_votes": 118974,
+        "other_votes": 9297,
+        "total_votes": 241728,
+        "dem_candidate": "Brian E. Frosh",
+        "rep_candidate": "Jeffrey N. Pritzker",
+        "winner": "Republican",
+        "winner_party": "REP",
+        "margin_pct": 2.282317315329627
+      },
+      "4": {
+        "dem_votes": 126742,
+        "rep_votes": 24850,
+        "other_votes": 3554,
+        "total_votes": 155146,
+        "dem_candidate": "Brian E. Frosh",
+        "rep_candidate": "Jeffrey N. Pritzker",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -65.67491266291107
+      },
+      "5": {
+        "dem_votes": 142886,
+        "rep_votes": 60784,
+        "other_votes": 5400,
+        "total_votes": 209070,
+        "dem_candidate": "Brian E. Frosh",
+        "rep_candidate": "Jeffrey N. Pritzker",
+        "winner": "Democratic",
+        "winner_party": "DEM",
+        "margin_pct": -39.27010092313579
+      },
       "6": {
-        "total_votes": 223465,
         "dem_votes": 77715,
         "rep_votes": 136128,
         "other_votes": 9622,
+        "total_votes": 223465,
         "dem_candidate": "Brian E. Frosh",
         "rep_candidate": "Jeffrey N. Pritzker",
         "winner": "Republican",
@@ -40,81 +95,26 @@
         "margin_pct": 26.139663929474416
       },
       "7": {
-        "total_votes": 180882,
         "dem_votes": 132308,
         "rep_votes": 41145,
         "other_votes": 7429,
+        "total_votes": 180882,
         "dem_candidate": "Brian E. Frosh",
         "rep_candidate": "Jeffrey N. Pritzker",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -50.39915525038423
       },
-      "3": {
-        "total_votes": 241728,
-        "dem_votes": 113457,
-        "rep_votes": 118974,
-        "other_votes": 9297,
-        "dem_candidate": "Brian E. Frosh",
-        "rep_candidate": "Jeffrey N. Pritzker",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 2.282317315329627
-      },
-      "2": {
-        "total_votes": 224857,
-        "dem_votes": 125169,
-        "rep_votes": 90958,
-        "other_votes": 8730,
-        "dem_candidate": "Brian E. Frosh",
-        "rep_candidate": "Jeffrey N. Pritzker",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -15.214558586123625
-      },
-      "1": {
-        "total_votes": 247545,
-        "dem_votes": 87539,
-        "rep_votes": 149828,
-        "other_votes": 10178,
-        "dem_candidate": "Brian E. Frosh",
-        "rep_candidate": "Jeffrey N. Pritzker",
-        "winner": "Republican",
-        "winner_party": "REP",
-        "margin_pct": 25.16269769132885
-      },
-      "5": {
-        "total_votes": 209070,
-        "dem_votes": 142886,
-        "rep_votes": 60784,
-        "other_votes": 5400,
-        "dem_candidate": "Brian E. Frosh",
-        "rep_candidate": "Jeffrey N. Pritzker",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -39.27010092313579
-      },
       "8": {
-        "total_votes": 194576,
         "dem_votes": 130030,
         "rep_votes": 59598,
         "other_votes": 4948,
+        "total_votes": 194576,
         "dem_candidate": "Brian E. Frosh",
         "rep_candidate": "Jeffrey N. Pritzker",
         "winner": "Democratic",
         "winner_party": "DEM",
         "margin_pct": -36.19768111175068
-      },
-      "4": {
-        "total_votes": 155146,
-        "dem_votes": 126742,
-        "rep_votes": 24850,
-        "other_votes": 3554,
-        "dem_candidate": "Brian E. Frosh",
-        "rep_candidate": "Jeffrey N. Pritzker",
-        "winner": "Democratic",
-        "winner_party": "DEM",
-        "margin_pct": -65.67491266291107
       }
     }
   }

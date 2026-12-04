@@ -79,10 +79,10 @@
   "general": {
     "results": {
       "1": {
-        "total_votes": 374425,
         "dem_votes": 140123,
         "rep_votes": 223279,
         "other_votes": 11023,
+        "total_votes": 374425,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Kathy Szeliga",
         "winner": "Republican",
@@ -90,10 +90,10 @@
         "margin_pct": 22.208987113574146
       },
       "2": {
-        "total_votes": 339912,
         "dem_votes": 200492,
         "rep_votes": 128107,
         "other_votes": 11313,
+        "total_votes": 339912,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Kathy Szeliga",
         "winner": "Democratic",
@@ -101,10 +101,10 @@
         "margin_pct": -21.29521758572807
       },
       "3": {
-        "total_votes": 364551,
         "dem_votes": 195333,
         "rep_votes": 157080,
         "other_votes": 12138,
+        "total_votes": 364551,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Kathy Szeliga",
         "winner": "Democratic",
@@ -112,10 +112,10 @@
         "margin_pct": -10.493182023914349
       },
       "4": {
-        "total_votes": 289581,
         "dem_votes": 244723,
         "rep_votes": 34384,
         "other_votes": 10474,
+        "total_votes": 289581,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Kathy Szeliga",
         "winner": "Democratic",
@@ -123,10 +123,10 @@
         "margin_pct": -72.63563562526546
       },
       "5": {
-        "total_votes": 336684,
         "dem_votes": 239551,
         "rep_votes": 85786,
         "other_votes": 11347,
+        "total_votes": 336684,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Kathy Szeliga",
         "winner": "Democratic",
@@ -134,10 +134,10 @@
         "margin_pct": -45.67042092882347
       },
       "6": {
-        "total_votes": 355823,
         "dem_votes": 142704,
         "rep_votes": 200185,
         "other_votes": 12934,
+        "total_votes": 355823,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Kathy Szeliga",
         "winner": "Republican",
@@ -145,10 +145,10 @@
         "margin_pct": 16.154380127198074
       },
       "7": {
-        "total_votes": 309231,
         "dem_votes": 231136,
         "rep_votes": 63776,
         "other_votes": 14319,
+        "total_votes": 309231,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Kathy Szeliga",
         "winner": "Democratic",
@@ -156,10 +156,10 @@
         "margin_pct": -54.12135264575674
       },
       "8": {
-        "total_votes": 355963,
         "dem_votes": 265970,
         "rep_votes": 79960,
         "other_votes": 10033,
+        "total_votes": 355963,
         "dem_candidate": "Chris Van Hollen",
         "rep_candidate": "Kathy Szeliga",
         "winner": "Democratic",

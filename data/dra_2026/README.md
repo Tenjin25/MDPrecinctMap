@@ -1,6 +1,6 @@
 # Maryland 2026 DRA block election imports
 
-The three CSVs contain one row for each of Maryland's 83,827 2020 Census
+The six CSVs contain one row for each of Maryland's 83,827 2020 Census
 blocks. The first field is the 15-digit `GEOID20`; `D`, `R`, and `Tot` are whole
 vote counts. In DRA 2020, import each file as a separate **Election** dataset
 for Maryland and set the three field short captions to **D**, **R**, and
@@ -11,6 +11,14 @@ for Maryland and set the three field short captions to **D**, **R**, and
 | `md_2026_governor_2020_blocks_dra.csv` | Governor |
 | `md_2026_comptroller_2020_blocks_dra.csv` | Comptroller |
 | `md_2026_attorney_general_2020_blocks_dra.csv` | Attorney General |
+| `md_2026_us_house_2020_blocks_dra.csv` | U.S. House |
+| `md_2026_state_senate_2020_blocks_dra.csv` | State Senate |
+| `md_2026_house_of_delegates_2020_blocks_dra.csv` | House of Delegates |
+
+The House of Delegates file sums **candidate votes** by party. In multi-member
+districts, a voter can vote for more than one candidate, so its `Tot` is not a
+ballot count and may be higher than turnout. Treat its DRA partisan summary as
+a candidate-vote measure, not directly comparable to the single-member races.
 
 These are estimates at block level, not SBE-reported block returns. The source
 votes are [SBE's 2026 precinct results](https://elections.maryland.gov/elections/2026/election_data/index.html).

@@ -11,6 +11,7 @@
   "all_block_weight": 4788295.0,
   "governor": {
     "file": "md_2026_governor_2020_blocks_dra.csv",
+    "vote_unit": "candidate_votes",
     "precincts": 1979,
     "blocks": 83827,
     "dem_votes": 1477881,
@@ -28,6 +29,7 @@
   },
   "comptroller": {
     "file": "md_2026_comptroller_2020_blocks_dra.csv",
+    "vote_unit": "candidate_votes",
     "precincts": 1979,
     "blocks": 83827,
     "dem_votes": 1554325,
@@ -45,6 +47,7 @@
   },
   "attorney_general": {
     "file": "md_2026_attorney_general_2020_blocks_dra.csv",
+    "vote_unit": "candidate_votes",
     "precincts": 1979,
     "blocks": 83827,
     "dem_votes": 1568006,
@@ -53,6 +56,60 @@
     "total_votes": 2245516,
     "county_district_fallback_precincts": 4,
     "county_district_fallback_votes": 2856,
+    "county_district_fallback_keys": [
+      "003:004-025",
+      "009:003-002",
+      "047:001-003",
+      "047:001-004"
+    ]
+  },
+  "us_house": {
+    "file": "md_2026_us_house_2020_blocks_dra.csv",
+    "vote_unit": "candidate_votes",
+    "precincts": 1979,
+    "blocks": 83827,
+    "dem_votes": 1566918,
+    "rep_votes": 651312,
+    "other_votes": 29405,
+    "total_votes": 2247635,
+    "county_district_fallback_precincts": 4,
+    "county_district_fallback_votes": 2855,
+    "county_district_fallback_keys": [
+      "003:004-025",
+      "009:003-002",
+      "047:001-003",
+      "047:001-004"
+    ]
+  },
+  "state_senate": {
+    "file": "md_2026_state_senate_2020_blocks_dra.csv",
+    "vote_unit": "candidate_votes",
+    "precincts": 1979,
+    "blocks": 83827,
+    "dem_votes": 1559253,
+    "rep_votes": 553972,
+    "other_votes": 21899,
+    "total_votes": 2135124,
+    "county_district_fallback_precincts": 4,
+    "county_district_fallback_votes": 2841,
+    "county_district_fallback_keys": [
+      "003:004-025",
+      "009:003-002",
+      "047:001-003",
+      "047:001-004"
+    ]
+  },
+  "house_of_delegates": {
+    "file": "md_2026_house_of_delegates_2020_blocks_dra.csv",
+    "vote_unit": "candidate_votes_including_multi_member_districts",
+    "precincts": 1979,
+    "blocks": 83827,
+    "dem_votes": 3448226,
+    "rep_votes": 973782,
+    "other_votes": 35203,
+    "total_votes": 4457211,
+    "county_district_fallback_precincts": 4,
+    "county_district_fallback_votes": 2862,
     "county_district_fallback_keys": [
       "003:004-025",
       "009:003-002",

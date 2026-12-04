@@ -26,6 +26,9 @@ CONTESTS = {
     "governor": "Governor",
     "comptroller": "Comptroller",
     "attorney_general": "Attorney General",
+    "us_house": "U.S. House",
+    "state_senate": "State Senator",
+    "house_of_delegates": "House of Delegates",
 }
 PARTIES = ("D", "R", "O")
 
@@ -203,6 +206,7 @@ def build_files(output: Path, votes, by_precinct, weights, districts, diagnostic
             raise RuntimeError(f"{contest} block totals do not match SBE: {source} != {actual}")
         diagnostics[contest] = {
             "file": path.name,
+            "vote_unit": "candidate_votes_including_multi_member_districts" if contest == "house_of_delegates" else "candidate_votes",
             "precincts": len(votes[office]),
             "blocks": len(block_ids),
             "dem_votes": actual["D"],

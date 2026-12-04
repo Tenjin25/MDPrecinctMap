@@ -1,5 +1,9 @@
 # Maryland boundary sources
 
+The `dra_2026/` folder has 2026 statewide election CSVs allocated to 2020
+Census blocks for DRA custom election import. Its README documents the
+geometry, vote weights, and import fields.
+
 - `SB1012-2022-Md-Congress-BEQ.xlsx` is the block-equivalency workbook for Maryland's enacted 2022 congressional plan.
 - `MCRC-2021-Final-Congressional-BEF.xlsx` is the block-equivalency workbook for the final congressional plan recommended to Governor Larry Hogan by the Maryland Citizens Redistricting Commission on November 5, 2021.
 - `MCRC-2021-Final-Congressional-Shapefile.zip` is the matching official MCRC GIS download.

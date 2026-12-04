@@ -1,0 +1,63 @@
+{
+  "sbe_source": "https://elections.maryland.gov/elections/2026/election_data/GG26_AllPrecincts.csv",
+  "precinct_geometry_source": "https://opendata.maryland.gov/api/v3/views/mcyz-p6xd/query.geojson?accessType=DOWNLOAD",
+  "block_geometry_source": "data/tl_2020_24_tabblock20.zip",
+  "block_weight_source": "data/md_2024_gen_2020_blocks_csv.zip:VAP_MOD",
+  "allocation_method": "2020 block internal point in 2026 precinct polygon; largest remainder by block VAP_MOD",
+  "geometry_features": 2040,
+  "blocks_assigned": 83827,
+  "blocks_using_nearest_precinct": 1901,
+  "nearest_precinct_block_weight": 982.0,
+  "all_block_weight": 4788295.0,
+  "governor": {
+    "file": "md_2026_governor_2020_blocks_dra.csv",
+    "precincts": 1979,
+    "blocks": 83827,
+    "dem_votes": 1477881,
+    "rep_votes": 684056,
+    "other_votes": 98668,
+    "total_votes": 2260605,
+    "county_district_fallback_precincts": 4,
+    "county_district_fallback_votes": 2866,
+    "county_district_fallback_keys": [
+      "003:004-025",
+      "009:003-002",
+      "047:001-003",
+      "047:001-004"
+    ]
+  },
+  "comptroller": {
+    "file": "md_2026_comptroller_2020_blocks_dra.csv",
+    "precincts": 1979,
+    "blocks": 83827,
+    "dem_votes": 1554325,
+    "rep_votes": 672740,
+    "other_votes": 2198,
+    "total_votes": 2229263,
+    "county_district_fallback_precincts": 4,
+    "county_district_fallback_votes": 2801,
+    "county_district_fallback_keys": [
+      "003:004-025",
+      "009:003-002",
+      "047:001-003",
+      "047:001-004"
+    ]
+  },
+  "attorney_general": {
+    "file": "md_2026_attorney_general_2020_blocks_dra.csv",
+    "precincts": 1979,
+    "blocks": 83827,
+    "dem_votes": 1568006,
+    "rep_votes": 675152,
+    "other_votes": 2358,
+    "total_votes": 2245516,
+    "county_district_fallback_precincts": 4,
+    "county_district_fallback_votes": 2856,
+    "county_district_fallback_keys": [
+      "003:004-025",
+      "009:003-002",
+      "047:001-003",
+      "047:001-004"
+    ]
+  }
+}
